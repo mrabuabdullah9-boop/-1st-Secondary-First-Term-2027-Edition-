@@ -1,0 +1,2313 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>1st Sec. English (2027) — Master Vocabulary & Quiz Hub | Prepared by Mr. Khalil Mohammed</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Alexandria:wght@500;700;800&family=Playfair+Display:ital,wght@0,700;1,600;1,700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --navy-950: #060d1f;
+    --navy-900: #0b1936;
+    --blue-800: #1e3a8a;
+    --blue-600: #2563eb;
+    --blue-500: #3b82f6;
+    --teal-700: #0f766e;
+    --teal-500: #14b8a6;
+    --gold-500: #eab308;
+    --gold-400: #facc15;
+    --gold-300: #fde047;
+    --gold-soft: #fef9c3;
+    --bg: #eef2f7;
+    --card: #ffffff;
+    --text: #0f172a;
+    --muted: #475569;
+    --border: #dce4ee;
+    --success: #15803d;
+    --success-bg: #dcfce7;
+    --danger: #b91c1c;
+    --danger-bg: #fee2e2;
+    --shadow-lg: 0 20px 38px -12px rgba(6, 13, 31, 0.14), 0 8px 16px -8px rgba(6, 13, 31, 0.06);
+    --shadow-md: 0 10px 22px -6px rgba(15, 23, 42, 0.08), 0 4px 8px -4px rgba(15, 23, 42, 0.04);
+  }
+
+  * {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+  }
+
+  body {
+    background: radial-gradient(circle at top right, #e0e7ff 0%, var(--bg) 42%, #e6fffa 100%);
+    background-attachment: fixed;
+    color: var(--text);
+    font-family: 'Plus Jakarta Sans', 'Alexandria', 'Segoe UI', Tahoma, sans-serif;
+    line-height: 1.65;
+    min-height: 100vh;
+  }
+
+  /* Deep-Sea Sail & Horizon Hero Header */
+  header.hero {
+    background: radial-gradient(circle at 82% 20%, rgba(56, 189, 248, 0.24) 0%, transparent 45%),
+                radial-gradient(circle at 15% 85%, rgba(20, 184, 166, 0.22) 0%, transparent 48%),
+                linear-gradient(135deg, #040b1a 0%, #0b2447 45%, #114b5f 82%, #0d3b66 100%);
+    color: #ffffff;
+    padding: 38px 22px 54px;
+    position: relative;
+    overflow: hidden;
+    border-bottom: 2px solid rgba(250, 204, 21, 0.5);
+  }
+
+  /* Flowing Nautical Sail Waves SVG Backdrop */
+  .hero-waves {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    opacity: 0.42;
+    z-index: 1;
+  }
+
+  .hero-inner {
+    max-width: 1220px;
+    margin: 0 auto;
+    position: relative;
+    z-index: 2;
+    display: grid;
+    grid-template-columns: 1.38fr 0.82fr;
+    gap: 28px;
+    align-items: center;
+  }
+
+  .hero-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(8px);
+    border: 1px solid rgba(250, 204, 21, 0.38);
+    padding: 5px 15px;
+    border-radius: 999px;
+    font-size: 0.82rem;
+    font-weight: 700;
+    letter-spacing: 0.4px;
+    margin-bottom: 12px;
+    color: var(--gold-300);
+  }
+
+  .hero-copy h1 {
+    font-size: 2.18rem;
+    font-weight: 800;
+    line-height: 1.22;
+    margin-bottom: 10px;
+    letter-spacing: -0.4px;
+    text-shadow: 0 2px 14px rgba(2, 8, 23, 0.45);
+  }
+
+  .hero-copy p {
+    font-size: 0.98rem;
+    color: rgba(241, 245, 249, 0.92);
+    max-width: 650px;
+    margin-bottom: 16px;
+  }
+
+  /* Smart Unit Progress Bar inside Hero */
+  .hero-progress-wrap {
+    background: rgba(6, 15, 36, 0.55);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(148, 163, 184, 0.28);
+    border-radius: 14px;
+    padding: 11px 16px;
+    max-width: 610px;
+  }
+
+  .hero-progress-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 0.82rem;
+    font-weight: 700;
+    color: #e2e8f0;
+    margin-bottom: 6px;
+    gap: 10px;
+  }
+
+  .hero-progress-pct {
+    color: var(--gold-300);
+    font-weight: 800;
+  }
+
+  .hero-progress-track {
+    width: 100%;
+    height: 8px;
+    background: rgba(255, 255, 255, 0.14);
+    border-radius: 999px;
+    overflow: hidden;
+  }
+
+  .hero-progress-fill {
+    height: 100%;
+    width: 0%;
+    background: linear-gradient(90deg, #38bdf8 0%, #2dd4bf 55%, #facc15 100%);
+    border-radius: 999px;
+    transition: width 0.4s cubic-bezier(0.22, 1, 0.36, 1);
+  }
+
+  /* Glassmorphic Spotlight Signature Card */
+  .signature-card {
+    background: linear-gradient(145deg, rgba(255, 255, 255, 0.16) 0%, rgba(15, 23, 42, 0.42) 100%);
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+    color: #ffffff;
+    border-radius: 20px;
+    padding: 18px 26px;
+    text-align: center;
+    border: 1.5px solid rgba(250, 204, 21, 0.65);
+    box-shadow: 0 18px 36px rgba(2, 6, 23, 0.45), 0 0 28px rgba(56, 189, 248, 0.18), inset 0 1px 0 rgba(255, 255, 255, 0.32);
+    position: relative;
+    max-width: 340px;
+    justify-self: end;
+    transition: transform 0.28s ease, box-shadow 0.28s ease, border-color 0.28s ease;
+  }
+
+  .signature-card:hover {
+    transform: translateY(-3px);
+    border-color: #fde047;
+    box-shadow: 0 22px 42px rgba(2, 6, 23, 0.55), 0 0 36px rgba(250, 204, 21, 0.28), inset 0 1px 0 rgba(255, 255, 255, 0.45);
+  }
+
+  .sig-row-top {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 0.8rem;
+    font-weight: 700;
+    color: #cbd5e1;
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+    margin-bottom: 3px;
+  }
+
+  .star-gold {
+    color: #facc15;
+    font-size: 0.95rem;
+    line-height: 1;
+    filter: drop-shadow(0 0 6px rgba(250, 204, 21, 0.6));
+  }
+
+  .sig-name {
+    font-family: 'Playfair Display', 'Georgia', 'Times New Roman', serif;
+    font-style: italic;
+    font-weight: 700;
+    font-size: 1.34rem;
+    color: #ffffff;
+    text-shadow: 0 2px 10px rgba(250, 204, 21, 0.3);
+    line-height: 1.32;
+    margin: 4px 0 6px;
+    letter-spacing: 0.3px;
+  }
+
+  .sig-star-bottom {
+    color: #facc15;
+    font-size: 0.95rem;
+    line-height: 1;
+    filter: drop-shadow(0 0 6px rgba(250, 204, 21, 0.6));
+  }
+
+  /* Sticky Control Bar */
+  .controls-bar {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    background: rgba(255, 255, 255, 0.94);
+    backdrop-filter: blur(14px);
+    border-bottom: 1px solid var(--border);
+    padding: 12px 20px;
+    box-shadow: 0 6px 20px rgba(15, 23, 42, 0.06);
+  }
+
+  .controls-inner {
+    max-width: 1220px;
+    margin: 0 auto;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    align-items: center;
+    justify-content: space-between;
+  }
+
+  .unit-tabs {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+  }
+
+  .tab-btn {
+    border: 1px solid var(--border);
+    background: #f8fafc;
+    color: var(--text);
+    padding: 8px 13px;
+    border-radius: 10px;
+    font-weight: 700;
+    font-size: 0.86rem;
+    cursor: pointer;
+    transition: all 0.2s ease;
+  }
+
+  .tab-btn:hover {
+    background: #e0e7ff;
+    border-color: var(--blue-500);
+    transform: translateY(-1px);
+  }
+
+  .tab-btn.active {
+    background: linear-gradient(135deg, var(--blue-800), var(--blue-600));
+    color: #ffffff;
+    border-color: var(--blue-800);
+    box-shadow: 0 4px 12px rgba(37, 99, 235, 0.3);
+  }
+
+  .tools-group {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    align-items: center;
+  }
+
+  .search-wrap {
+    display: inline-flex;
+    align-items: center;
+    background: #ffffff;
+    border: 1.5px solid #cbd5e1;
+    border-radius: 10px;
+    padding: 2px 6px 2px 12px;
+    transition: border-color 0.2s, box-shadow 0.2s;
+  }
+
+  .search-wrap:focus-within {
+    border-color: var(--blue-600);
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.14);
+  }
+
+  .search-box {
+    border: none;
+    outline: none;
+    font-size: 0.9rem;
+    width: 195px;
+    padding: 6px 4px;
+    background: transparent;
+    color: var(--text);
+  }
+
+  .voice-btn {
+    border: none;
+    background: #eff6ff;
+    color: var(--blue-800);
+    border-radius: 8px;
+    width: 34px;
+    height: 32px;
+    font-size: 1rem;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.2s ease;
+  }
+
+  .voice-btn:hover {
+    background: var(--blue-600);
+    color: #ffffff;
+  }
+
+  .voice-btn.listening {
+    background: #dc2626;
+    color: #ffffff;
+    animation: pulseMic 1.1s infinite;
+  }
+
+  @keyframes pulseMic {
+    0% { box-shadow: 0 0 0 0 rgba(220, 38, 38, 0.55); }
+    70% { box-shadow: 0 0 0 9px rgba(220, 38, 38, 0); }
+    100% { box-shadow: 0 0 0 0 rgba(220, 38, 38, 0); }
+  }
+
+  .voice-status {
+    font-size: 0.8rem;
+    font-weight: 700;
+    color: var(--teal-700);
+    min-width: 10px;
+  }
+
+  .tool-btn {
+    padding: 8px 12px;
+    border-radius: 10px;
+    border: 1px solid #cbd5e1;
+    background: #ffffff;
+    color: var(--text);
+    font-weight: 700;
+    font-size: 0.84rem;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    transition: all 0.2s ease;
+  }
+
+  .tool-btn:hover {
+    background: #f1f5f9;
+    border-color: #94a3b8;
+  }
+
+  .tool-btn.active-toggle {
+    background: var(--gold-soft);
+    border-color: var(--gold-500);
+    color: #854d0e;
+  }
+
+  /* Main Layout */
+  .container {
+    max-width: 1220px;
+    margin: 28px auto;
+    padding: 0 18px 64px;
+  }
+
+  .unit-banner {
+    background: var(--card);
+    border-left: 6px solid var(--blue-800);
+    border-radius: 16px;
+    padding: 22px 26px;
+    margin-bottom: 24px;
+    box-shadow: var(--shadow-md);
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 14px;
+  }
+
+  .unit-banner h2 {
+    font-size: 1.55rem;
+    font-weight: 800;
+    color: var(--blue-800);
+  }
+
+  .ar-subtitle {
+    display: block;
+    font-family: 'Alexandria', sans-serif;
+    font-size: 1.02rem;
+    color: var(--teal-700);
+    font-weight: 700;
+    margin-top: 2px;
+  }
+
+  .unit-stats {
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+  }
+
+  .stat-pill {
+    background: #eff6ff;
+    color: var(--blue-800);
+    border: 1px solid #bfdbfe;
+    padding: 5px 12px;
+    border-radius: 999px;
+    font-size: 0.8rem;
+    font-weight: 800;
+  }
+
+  .section-card {
+    background: var(--card);
+    border-radius: 16px;
+    padding: 24px;
+    margin-bottom: 24px;
+    box-shadow: var(--shadow-md);
+    border: 1px solid var(--border);
+  }
+
+  .section-title {
+    font-size: 1.18rem;
+    font-weight: 800;
+    color: var(--text);
+    margin-bottom: 18px;
+    padding-bottom: 12px;
+    border-bottom: 2px solid #f1f5f9;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+  }
+
+  .section-tag {
+    font-size: 0.78rem;
+    background: #e0f2fe;
+    color: #0369a1;
+    padding: 4px 11px;
+    border-radius: 999px;
+    font-weight: 800;
+  }
+
+  /* Vocabulary Cards */
+  .vocab-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(275px, 1fr));
+    gap: 15px;
+  }
+
+  .vocab-card {
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    padding: 15px 17px;
+    background: linear-gradient(180deg, #ffffff 0%, #f8fafc 100%);
+    transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+  }
+
+  .vocab-card:hover {
+    transform: translateY(-3px);
+    border-color: var(--blue-500);
+    box-shadow: 0 12px 24px rgba(37, 99, 235, 0.11);
+  }
+
+  .vocab-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    margin-bottom: 6px;
+  }
+
+  .word-en {
+    font-size: 1.12rem;
+    font-weight: 800;
+    color: var(--blue-800);
+  }
+
+  .pos-tag {
+    font-size: 0.72rem;
+    background: #e2e8f0;
+    color: #334155;
+    padding: 2px 7px;
+    border-radius: 6px;
+    font-weight: 800;
+    margin-left: 6px;
+  }
+
+  .word-ar {
+    font-family: 'Alexandria', sans-serif;
+    font-size: 1rem;
+    font-weight: 700;
+    color: var(--teal-700);
+    direction: rtl;
+    text-align: right;
+    margin-bottom: 8px;
+  }
+
+  .word-def {
+    font-size: 0.85rem;
+    color: var(--muted);
+    border-top: 1px dashed #cbd5e1;
+    padding-top: 7px;
+  }
+
+  .speak-btn {
+    background: #eff6ff;
+    color: var(--blue-800);
+    border: 1px solid #bfdbfe;
+    border-radius: 9px;
+    padding: 5px 10px;
+    font-size: 0.84rem;
+    font-weight: 800;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    transition: all 0.16s ease;
+    flex-shrink: 0;
+  }
+
+  .speak-btn:hover {
+    background: var(--blue-800);
+    color: #ffffff;
+    border-color: var(--blue-800);
+  }
+
+  .speak-btn:active {
+    transform: scale(0.95);
+  }
+
+  /* Tables */
+  .table-wrap {
+    overflow-x: auto;
+    border-radius: 12px;
+    border: 1px solid var(--border);
+  }
+
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: left;
+  }
+
+  th {
+    background: var(--navy-900);
+    color: #ffffff;
+    padding: 12px 15px;
+    font-size: 0.9rem;
+    font-weight: 800;
+  }
+
+  td {
+    padding: 12px 15px;
+    border-bottom: 1px solid var(--border);
+    font-size: 0.94rem;
+    vertical-align: middle;
+  }
+
+  tr:nth-child(even) td {
+    background: #f8fafc;
+  }
+
+  tr:last-child td {
+    border-bottom: none;
+  }
+
+  .cell-flex {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+  }
+
+  .ar-inline {
+    font-family: 'Alexandria', sans-serif;
+    color: var(--teal-700);
+    font-weight: 700;
+    font-size: 0.88rem;
+    display: block;
+    margin-top: 2px;
+  }
+
+  /* Prepositions */
+  .prep-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(310px, 1fr));
+    gap: 12px;
+  }
+
+  .prep-item {
+    background: #f8fafc;
+    border: 1px solid var(--border);
+    border-left: 4px solid var(--teal-700);
+    border-radius: 12px;
+    padding: 12px 15px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+  }
+
+  .prep-en {
+    font-weight: 800;
+    color: var(--text);
+    font-size: 0.98rem;
+  }
+
+  .prep-ar {
+    font-family: 'Alexandria', sans-serif;
+    color: var(--teal-700);
+    font-weight: 700;
+    font-size: 0.9rem;
+    margin-top: 2px;
+  }
+
+  /* Hide Arabic Mode */
+  body.hide-arabic .word-ar,
+  body.hide-arabic .ar-inline,
+  body.hide-arabic .prep-ar,
+  body.hide-arabic .ar-subtitle {
+    filter: blur(6px);
+    user-select: none;
+    transition: filter 0.2s ease;
+  }
+
+  body.hide-arabic .word-ar:hover,
+  body.hide-arabic .ar-inline:hover,
+  body.hide-arabic .prep-ar:hover {
+    filter: none;
+  }
+
+  /* Interactive Quiz */
+  .quiz-box {
+    background: linear-gradient(180deg, #ffffff 0%, #f8fafc 100%);
+    border: 2px solid #cbd5e1;
+    border-radius: 18px;
+    padding: 26px;
+    margin-top: 28px;
+    box-shadow: var(--shadow-lg);
+  }
+
+  .quiz-header {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 20px;
+    padding-bottom: 14px;
+    border-bottom: 2px solid #e2e8f0;
+  }
+
+  .quiz-header h3 {
+    font-size: 1.32rem;
+    font-weight: 800;
+    color: var(--blue-800);
+  }
+
+  .progress-pill {
+    background: #eff6ff;
+    color: var(--blue-800);
+    border: 1px solid #bfdbfe;
+    padding: 6px 14px;
+    border-radius: 999px;
+    font-weight: 800;
+    font-size: 0.88rem;
+  }
+
+  .q-card {
+    background: #ffffff;
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    padding: 16px 18px;
+    margin-bottom: 14px;
+    transition: border-color 0.2s ease;
+  }
+
+  .q-card.card-correct {
+    border-color: var(--success);
+    background: #f0fdf4;
+  }
+
+  .q-card.card-wrong {
+    border-color: var(--danger);
+    background: #fef2f2;
+  }
+
+  .q-card.card-unanswered {
+    border-color: #f59e0b;
+    background: #fffbeb;
+  }
+
+  .q-top {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 12px;
+    margin-bottom: 12px;
+  }
+
+  .q-text {
+    font-weight: 700;
+    font-size: 1rem;
+    color: var(--text);
+  }
+
+  .options-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+    gap: 10px;
+  }
+
+  .opt-btn {
+    text-align: left;
+    padding: 10px 14px;
+    border: 1.5px solid #cbd5e1;
+    border-radius: 10px;
+    background: #f8fafc;
+    color: var(--text);
+    font-size: 0.93rem;
+    font-weight: 700;
+    cursor: pointer;
+    transition: all 0.16s ease;
+  }
+
+  .opt-btn:hover:not(:disabled) {
+    background: #e0e7ff;
+    border-color: var(--blue-500);
+  }
+
+  .opt-btn.selected {
+    background: #dbeafe;
+    border-color: var(--blue-800);
+    color: var(--blue-900);
+    box-shadow: inset 0 0 0 1px var(--blue-800);
+  }
+
+  .opt-btn.correct-ans {
+    background: var(--success-bg) !important;
+    border-color: var(--success) !important;
+    color: #14532d !important;
+    font-weight: 800;
+  }
+
+  .opt-btn.wrong-ans {
+    background: var(--danger-bg) !important;
+    border-color: var(--danger) !important;
+    color: #7f1d1d !important;
+  }
+
+  .q-feedback {
+    margin-top: 10px;
+    font-size: 0.88rem;
+    font-weight: 700;
+  }
+
+  .quiz-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    align-items: center;
+    margin-top: 16px;
+  }
+
+  .check-btn {
+    background: linear-gradient(135deg, var(--blue-800), var(--blue-600));
+    color: #ffffff;
+    border: none;
+    padding: 12px 24px;
+    border-radius: 11px;
+    font-weight: 800;
+    font-size: 0.96rem;
+    cursor: pointer;
+    box-shadow: 0 6px 16px rgba(37, 99, 235, 0.28);
+    transition: transform 0.15s ease, opacity 0.15s ease;
+  }
+
+  .check-btn:hover {
+    transform: translateY(-1px);
+    opacity: 0.96;
+  }
+
+  .reset-btn {
+    background: #ffffff;
+    color: var(--teal-700);
+    border: 2px solid var(--teal-700);
+    padding: 10px 20px;
+    border-radius: 11px;
+    font-weight: 800;
+    font-size: 0.94rem;
+    cursor: pointer;
+    transition: all 0.15s ease;
+  }
+
+  .reset-btn:hover {
+    background: var(--teal-700);
+    color: #ffffff;
+  }
+
+  .result-banner {
+    margin-top: 18px;
+    padding: 16px 20px;
+    border-radius: 14px;
+    background: linear-gradient(135deg, #eff6ff 0%, #f0fdf4 100%);
+    border: 1.5px solid #93c5fd;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+  }
+
+  .result-score {
+    font-size: 1.15rem;
+    font-weight: 800;
+    color: var(--blue-800);
+  }
+
+  .result-msg {
+    font-family: 'Alexandria', sans-serif;
+    font-size: 0.95rem;
+    font-weight: 700;
+    color: var(--success);
+  }
+
+  footer.site-footer {
+    text-align: center;
+    padding: 26px 20px;
+    color: var(--muted);
+    font-size: 0.9rem;
+    border-top: 1px solid var(--border);
+    background: #ffffff;
+  }
+
+
+  /* Distinct color identity per unit tab */
+  .tab-btn.u-unit1 { background: linear-gradient(135deg, #eff6ff, #dbeafe); border-color: #93c5fd; color: #1e3a8a; }
+  .tab-btn.u-unit2 { background: linear-gradient(135deg, #f0fdfa, #ccfbf1); border-color: #5eead4; color: #0f766e; }
+  .tab-btn.u-unit3 { background: linear-gradient(135deg, #fffbeb, #fef3c7); border-color: #fcd34d; color: #92400e; }
+  .tab-btn.u-unit4 { background: linear-gradient(135deg, #f0fdf4, #dcfce7); border-color: #86efac; color: #166534; }
+  .tab-btn.u-unit5 { background: linear-gradient(135deg, #f5f3ff, #ede9fe); border-color: #c4b5fd; color: #5b21b6; }
+  .tab-btn.u-unit6 { background: linear-gradient(135deg, #fff1f2, #ffe4e6); border-color: #fda4af; color: #9f1239; }
+  .tab-btn.u-story { background: linear-gradient(135deg, #ecfeff, #cffafe); border-color: #67e8f9; color: #155e75; }
+
+  .tab-btn.u-unit1.active { background: linear-gradient(135deg, #1d4ed8, #2563eb); border-color: #1e40af; color: #ffffff; box-shadow: 0 6px 16px rgba(37, 99, 235, 0.35); }
+  .tab-btn.u-unit2.active { background: linear-gradient(135deg, #0f766e, #0d9488); border-color: #115e59; color: #ffffff; box-shadow: 0 6px 16px rgba(13, 148, 136, 0.35); }
+  .tab-btn.u-unit3.active { background: linear-gradient(135deg, #b45309, #d97706); border-color: #92400e; color: #ffffff; box-shadow: 0 6px 16px rgba(217, 119, 6, 0.35); }
+  .tab-btn.u-unit4.active { background: linear-gradient(135deg, #15803d, #16a34a); border-color: #166534; color: #ffffff; box-shadow: 0 6px 16px rgba(22, 163, 74, 0.35); }
+  .tab-btn.u-unit5.active { background: linear-gradient(135deg, #6d28d9, #7c3aed); border-color: #5b21b6; color: #ffffff; box-shadow: 0 6px 16px rgba(124, 58, 237, 0.35); }
+  .tab-btn.u-unit6.active { background: linear-gradient(135deg, #be123c, #e11d48); border-color: #9f1239; color: #ffffff; box-shadow: 0 6px 16px rgba(225, 29, 72, 0.35); }
+  .tab-btn.u-story.active { background: linear-gradient(135deg, #0e7490, #06b6d4); border-color: #155e75; color: #ffffff; box-shadow: 0 6px 16px rgba(6, 182, 212, 0.35); }
+
+  .search-lang-btn {
+    border: none;
+    background: linear-gradient(135deg, #1e3a8a, #0f766e);
+    color: #ffffff;
+    border-radius: 8px;
+    padding: 5px 9px;
+    font-size: 0.76rem;
+    font-weight: 800;
+    cursor: pointer;
+    margin-right: 4px;
+    transition: transform 0.15s ease, opacity 0.15s ease;
+    white-space: nowrap;
+  }
+
+  .search-lang-btn:hover {
+    opacity: 0.92;
+    transform: translateY(-1px);
+  }
+
+  .search-lang-btn.ar-mode {
+    background: linear-gradient(135deg, #b45309, #d97706);
+  }
+
+  /* Distinct color styling for each control button */
+  #speedBtn {
+    background: linear-gradient(135deg, #f0fdfa, #ccfbf1);
+    border-color: #5eead4;
+    color: #0f766e;
+  }
+  #speedBtn:hover {
+    background: linear-gradient(135deg, #ccfbf1, #99f6e4);
+  }
+  #speedBtn.active-toggle {
+    background: linear-gradient(135deg, #0f766e, #0d9488);
+    border-color: #115e59;
+    color: #ffffff;
+  }
+
+  #hideArBtn {
+    background: linear-gradient(135deg, #fefce8, #fef08a);
+    border-color: #facc15;
+    color: #854d0e;
+  }
+  #hideArBtn:hover {
+    background: linear-gradient(135deg, #fef08a, #fde047);
+  }
+  #hideArBtn.active-toggle {
+    background: linear-gradient(135deg, #ca8a04, #eab308);
+    border-color: #854d0e;
+    color: #ffffff;
+  }
+
+  .check-btn {
+    background: linear-gradient(135deg, #1d4ed8, #2563eb) !important;
+  }
+
+  .reset-btn {
+    background: linear-gradient(135deg, #fff1f2, #ffe4e6) !important;
+    color: #be123c !important;
+    border-color: #fda4af !important;
+  }
+  .reset-btn:hover {
+    background: linear-gradient(135deg, #be123c, #e11d48) !important;
+    color: #ffffff !important;
+    border-color: #9f1239 !important;
+  }
+
+  @media (max-width: 900px) {
+    .hero-inner {
+      grid-template-columns: 1fr;
+      text-align: center;
+    }
+    .hero-copy p {
+      margin: 0 auto;
+    }
+  }
+
+  @media (max-width: 640px) {
+    .hero-copy h1 {
+      font-size: 1.58rem;
+    }
+    .search-box {
+      width: 145px;
+    }
+    .quiz-box {
+      padding: 18px;
+    }
+  }
+
+  /* Accent & Focus Mode Buttons */
+  #accentBtn {
+    background: linear-gradient(135deg, #eff6ff, #dbeafe);
+    border-color: #93c5fd;
+    color: #1e40af;
+  }
+  #accentBtn:hover {
+    background: linear-gradient(135deg, #dbeafe, #bfdbfe);
+  }
+  #accentBtn.uk-mode {
+    background: linear-gradient(135deg, #4f46e5, #6366f1);
+    border-color: #4338ca;
+    color: #ffffff;
+  }
+
+  #focusBtn {
+    background: linear-gradient(135deg, #f5f3ff, #ede9fe);
+    border-color: #c4b5fd;
+    color: #5b21b6;
+  }
+  #focusBtn:hover {
+    background: linear-gradient(135deg, #ede9fe, #ddd6fe);
+  }
+  #focusBtn.active-toggle {
+    background: linear-gradient(135deg, #6d28d9, #7c3aed);
+    border-color: #5b21b6;
+    color: #ffffff;
+  }
+
+  /* Focus Mode Layout */
+  body.focus-mode header.hero,
+  body.focus-mode footer.site-footer,
+  body.focus-mode .unit-stats {
+    display: none;
+  }
+  body.focus-mode .container {
+    max-width: 860px;
+    margin-top: 16px;
+  }
+  body.focus-mode .vocab-grid {
+    grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+  }
+
+  /* Flip Flashcard Styling & Active Speaking Glow */
+  .vocab-card {
+    cursor: pointer;
+    position: relative;
+  }
+  .vocab-card.speaking-now,
+  .q-card.speaking-now,
+  tr.speaking-now td,
+  .prep-item.speaking-now {
+    box-shadow: 0 0 0 2.5px #2563eb, 0 10px 24px rgba(37, 99, 235, 0.2) !important;
+    background: #eff6ff !important;
+    transition: all 0.2s ease;
+  }
+
+  .card-flip-hint {
+    font-size: 0.72rem;
+    color: #64748b;
+    font-weight: 700;
+    margin-top: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+
+  .vocab-card.flipped {
+    background: linear-gradient(145deg, #0b2447 0%, #114b5f 100%);
+    color: #ffffff;
+    border-color: #38bdf8;
+  }
+  .vocab-card.flipped .word-en {
+    color: #fde047;
+  }
+  .vocab-card.flipped .pos-tag {
+    background: rgba(255, 255, 255, 0.16);
+    color: #e0f2fe;
+  }
+  .vocab-card.flipped .word-ar {
+    color: #5eead4;
+  }
+  .vocab-card.flipped .word-def {
+    color: #f8fafc;
+    font-size: 0.94rem;
+    font-weight: 600;
+    border-top-color: rgba(255, 255, 255, 0.22);
+  }
+  .vocab-card.flipped .card-flip-hint {
+    color: #bae6fd;
+  }
+  .vocab-card.flipped .speak-btn {
+    background: rgba(255, 255, 255, 0.16);
+    color: #ffffff;
+    border-color: rgba(255, 255, 255, 0.35);
+  }
+
+  .mastered-badge {
+    font-size: 0.72rem;
+    padding: 2px 8px;
+    border-radius: 999px;
+    background: #dcfce7;
+    color: #15803d;
+    font-weight: 800;
+  }
+
+  /* Automatic Mistakes Review Bank */
+  .mistakes-bank {
+    margin-top: 20px;
+    background: #fffbeb;
+    border: 2px solid #f59e0b;
+    border-radius: 16px;
+    padding: 20px;
+  }
+  .mistakes-bank-header {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 14px;
+    padding-bottom: 10px;
+    border-bottom: 1.5px solid #fde68a;
+  }
+  .mistakes-bank-header h4 {
+    color: #92400e;
+    font-size: 1.08rem;
+    font-weight: 800;
+  }
+  .retry-mistakes-btn {
+    background: linear-gradient(135deg, #d97706, #f59e0b);
+    color: #ffffff;
+    border: none;
+    padding: 8px 16px;
+    border-radius: 10px;
+    font-weight: 800;
+    font-size: 0.85rem;
+    cursor: pointer;
+    box-shadow: 0 4px 12px rgba(217, 119, 6, 0.28);
+  }
+  .retry-mistakes-btn:hover {
+    opacity: 0.94;
+  }
+  .mistake-item {
+    background: #ffffff;
+    border: 1px solid #fcd34d;
+    border-radius: 12px;
+    padding: 12px 15px;
+    margin-bottom: 10px;
+  }
+  .mistake-item:last-child {
+    margin-bottom: 0;
+  }
+  .mistake-q {
+    font-weight: 700;
+    color: #0f172a;
+    margin-bottom: 6px;
+    font-size: 0.95rem;
+  }
+  .mistake-meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 14px;
+    font-size: 0.86rem;
+    font-weight: 700;
+  }
+
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <svg class="hero-waves" viewBox="0 0 1440 320" preserveAspectRatio="none" aria-hidden="true">
+    <path fill="rgba(56,189,248,0.16)" d="M0,192L60,186.7C120,181,240,171,360,181.3C480,192,600,224,720,218.7C840,213,960,171,1080,154.7C1200,139,1320,149,1380,154.7L1440,160L1440,320L1380,320C1320,320,1200,320,1080,320C960,320,840,320,720,320C600,320,480,320,360,320C240,320,120,320,60,320L0,320Z"></path>
+    <path fill="rgba(20,184,166,0.18)" d="M0,256L80,240C160,224,320,192,480,197.3C640,203,800,245,960,250.7C1120,256,1280,224,1360,208L1440,192L1440,320L1360,320C1280,320,1120,320,960,320C800,320,640,320,480,320C320,320,160,320,80,320L0,320Z"></path>
+    <path fill="none" stroke="rgba(250,204,21,0.22)" stroke-width="2" d="M-40,90 Q360,10 760,110 T1500,70"></path>
+  </svg>
+
+  <div class="hero-inner">
+    <div class="hero-copy">
+      <div class="hero-badge">✦ 1st Secondary • First Term (2027 Edition) • General &amp; Azhar ✦</div>
+      <h1>Master English Vocabulary &amp; Interactive Hub</h1>
+      <p>Comprehensive unit-by-unit reference covering core &amp; extra vocabulary, definitions, synonyms &amp; antonyms, word derivatives, prepositions, <em>The Old Man and the Sea</em> terms, voice search, audio pronunciation, and end-of-unit quizzes.</p>
+
+      <div class="hero-progress-wrap" aria-label="Unit Study Progress">
+        <div class="hero-progress-top">
+          <span id="heroProgressLabel">📊 Unit Progress: 0% Completed</span>
+          <span class="hero-progress-pct" id="heroProgressPct">0%</span>
+        </div>
+        <div class="hero-progress-track">
+          <div class="hero-progress-fill" id="heroProgressFill"></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="signature-card" aria-label="Prepared by Mr. Khalil Mohammed">
+      <div class="sig-row-top">
+        <span class="star-gold">★</span>
+        <span>Prepared by</span>
+      </div>
+      <div class="sig-name">Mr. Khalil Mohammed</div>
+      <div class="sig-star-bottom">★</div>
+    </div>
+  </div>
+</header>
+
+<div class="controls-bar">
+  <div class="controls-inner">
+    <div class="unit-tabs" id="unitTabs"></div>
+    <div class="tools-group">
+      <div class="search-wrap">
+        <button type="button" class="search-lang-btn" id="searchLangBtn" onclick="toggleSearchLang()" title="Switch Search & Voice Language: English / عربي">EN</button>
+        <input type="text" id="searchInput" class="search-box" placeholder="Search English word..." aria-label="Search vocabulary">
+        <button type="button" class="voice-btn" id="voiceBtn" onclick="startVoiceSearch()" title="Voice Search" aria-label="Voice Search">🎤</button>
+      </div>
+      <span class="voice-status" id="voiceStatus"></span>
+      <button type="button" class="tool-btn" id="accentBtn" onclick="toggleAccent()" title="Switch Pronunciation Accent (US / UK)">🇺🇸 US</button>
+      <button type="button" class="tool-btn" id="speedBtn" onclick="toggleSpeed()">🐢 Speed: Normal</button>
+      <button type="button" class="tool-btn" id="hideArBtn" onclick="toggleArabic()">👁️ Hide Arabic</button>
+      <button type="button" class="tool-btn" id="focusBtn" onclick="toggleFocusMode()" title="Distraction-Free Study Mode">🎯 Focus</button>
+    </div>
+  </div>
+</div>
+
+<main class="container" id="mainContainer"></main>
+
+<footer class="site-footer">
+  1st Secondary English (First Term — 2027) • Prepared by <strong>Mr. Khalil Mohammed</strong> • Click any 🔊 button to hear native English pronunciation
+</footer>
+
+<script>
+const unitsData = [
+  {
+    id: "unit1",
+    tab: "Unit 1",
+    title: "Unit 1: Egypt's Heritage",
+    arTitle: "تراث مصر وحضارتها",
+    vocab: [
+      { en: "Heritage", pos: "n.", ar: "تراث", def: "Traditions, buildings, and culture passed down from past generations." },
+      { en: "Identity", pos: "n.", ar: "هوية", def: "Who a person or nation is; the qualities that make them unique." },
+      { en: "Monument", pos: "n.", ar: "أثر / معلم تذكاري", def: "A historic structure or statue built to remember events or people." },
+      { en: "Civilization", pos: "n.", ar: "حضارة", def: "An advanced human society with cities, laws, arts, and writing." },
+      { en: "Preserve", pos: "v.", ar: "يحفظ / يصون", def: "To keep something safe from harm, damage, or loss." },
+      { en: "Artifact", pos: "n.", ar: "قطعة أثرية", def: "An object made by humans in the past of historical interest." },
+      { en: "Legacy", pos: "n.", ar: "إرث / تركة حضارية", def: "Something handed down from earlier times that still matters today." },
+      { en: "Restore", pos: "v.", ar: "يرمم / يعيد لحالته", def: "To repair an old building or artwork to its original condition." },
+      { en: "Ancestor", pos: "n.", ar: "سلف / جد أقدم", def: "A person in your family who lived a long time ago." },
+      { en: "Descendant", pos: "n.", ar: "سليل / حفيد", def: "A person related to someone who lived in the past." },
+      { en: "Architecture", pos: "n.", ar: "فن العمارة", def: "The art and science of designing and constructing buildings." },
+      { en: "Awareness", pos: "n.", ar: "وعي / إدراك", def: "Knowledge and understanding of a subject or situation." },
+      { en: "Determination", pos: "n.", ar: "عزيمة / إصرار", def: "Firmness of purpose; not giving up easily." },
+      { en: "Harmony", pos: "n.", ar: "انسجام / تناغم", def: "Peaceful agreement and balance between different parts." },
+      { en: "Magnificent", pos: "adj.", ar: "رائع / عظيم", def: "Extremely beautiful, impressive, or grand." },
+      { en: "Achievement", pos: "n.", ar: "إنجاز", def: "Something important succeeded in through hard work." },
+      { en: "Iconic", pos: "adj.", ar: "أيقوني / رمز شهير", def: "Widely recognized and admired as a symbol." },
+      { en: "Survival", pos: "n.", ar: "البقاء على قيد الحياة", def: "Continuing to live or exist despite danger or hardship." },
+      { en: "Wisdom", pos: "n.", ar: "حكمة", def: "Good judgment based on deep knowledge and experience." },
+      { en: "Roots", pos: "n.", ar: "جذور / أصول", def: "The cultural or family origins of a person or community." },
+      { en: "Display", pos: "v./n.", ar: "يعرض / عرض", def: "To put something in a public place so people can see it." },
+      { en: "Foundation", pos: "n.", ar: "أساس / مؤسسة", def: "The solid base on which something is built." }
+    ],
+    synAnt: [
+      { word: "Preserve", ar: "يحفظ", syn: "protect / conserve", synAr: "يحمي / يصون", ant: "destroy / neglect", antAr: "يدمر / يهمل" },
+      { word: "Ancient", ar: "قديم جداً", syn: "antique / historic", synAr: "أثري / تاريخي", ant: "modern / recent", antAr: "حديث / معاصر" },
+      { word: "Magnificent", ar: "رائع", syn: "splendid / grand", synAr: "بديع / عظيم", ant: "ordinary / plain", antAr: "عادي / بسيط" },
+      { word: "Harmony", ar: "انسجام", syn: "unity / agreement", synAr: "وحدة / توافق", ant: "conflict / discord", antAr: "نزاع / تنافر" },
+      { word: "Determination", ar: "إصرار", syn: "resolve / willpower", synAr: "عزيمة / إرادة", ant: "hesitation / weakness", antAr: "تردد / ضعف" },
+      { word: "Restore", ar: "يرمم", syn: "renovate / rebuild", synAr: "يجدد / يعيد بناء", ant: "ruin / demolish", antAr: "يخرب / يهدم" }
+    ],
+    derivatives: [
+      { verb: "preserve", vAr: "يحفظ", noun: "preservation", nAr: "حفظ / صيانة", adj: "preserved", aAr: "محفوظ" },
+      { verb: "civilize", vAr: "يُحضّر", noun: "civilization", nAr: "حضارة", adj: "civilized", aAr: "متحضر" },
+      { verb: "restore", vAr: "يرمم", noun: "restoration", nAr: "ترميم", adj: "restored", aAr: "مُرمَّم" },
+      { verb: "achieve", vAr: "ينجز", noun: "achievement", nAr: "إنجاز", adj: "achievable", aAr: "قابل للتحقيق" },
+      { verb: "determine", vAr: "يقرر / يصمم", noun: "determination", nAr: "عزيمة", adj: "determined", aAr: "مصمم / عازم" }
+    ],
+    prepositions: [
+      { en: "pass down to", ar: "يورّث أو ينقل إلى الأجيال" },
+      { en: "protect ... from / against", ar: "يحمي ... من" },
+      { en: "proud of / take pride in", ar: "فخور بـ" },
+      { en: "have roots in", ar: "له جذور متأصلة في" },
+      { en: "raise awareness of / about", ar: "ينشر الوعي بـ" },
+      { en: "in harmony with", ar: "في انسجام وتناغم مع" },
+      { en: "on display / on exhibit", ar: "معروض للجمهور" },
+      { en: "contribute to", ar: "يساهم في" }
+    ],
+    quiz: [
+      { q: "Archaeologists work tirelessly to ______ ancient temples from weather damage.", opts: ["destroy", "preserve", "ignore", "waste"], ans: 1 },
+      { q: "A clay pot discovered inside an old tomb is a valuable historical ______.", opts: ["artifact", "vacancy", "rumor", "salary"], ans: 0 },
+      { q: "Modern Egyptians take great pride ______ their rich cultural heritage.", opts: ["on", "at", "in", "to"], ans: 2 },
+      { q: "The word 'splendid' is a synonym for ______.", opts: ["magnificent", "ordinary", "plain", "weak"], ans: 0 },
+      { q: "The antonym of 'ancient' is ______.", opts: ["historic", "antique", "modern", "old"], ans: 2 },
+      { q: "The government funded the ______ of the old Islamic mosque.", opts: ["restore", "restoration", "restored", "restoring"], ans: 1 },
+      { q: "Traditions and folk stories are passed ______ from grandparents to children.", opts: ["down", "off", "out", "away"], ans: 0 },
+      { q: "Living in ______ with nature helps protect our planet.", opts: ["conflict", "harmony", "hesitation", "ruin"], ans: 1 },
+      { q: "The Pyramids of Giza are ______ landmarks recognized worldwide.", opts: ["iconic", "anxious", "fake", "scarce"], ans: 0 },
+      { q: "She showed strong ______ to finish her studies despite all difficulties.", opts: ["weakness", "determination", "discord", "neglect"], ans: 1 }
+    ,
+      { q: "The new museum will ______ rare pharaonic statues in a special hall.", opts: ["display", "deplete", "exaggerate", "refute"], ans: 0 },
+      { q: "A strong ______ is needed to support a tall historical building.", opts: ["foundation", "rumor", "vacancy", "gesture"], ans: 0 },
+      { q: "Ancient Egyptian ______ was famous for huge stone columns and temples.", opts: ["architecture", "scarcity", "deception", "hesitation"], ans: 0 },
+      { q: "The word 'conserve' is closest in meaning to ______.", opts: ["preserve", "destroy", "neglect", "ruin"], ans: 0 },
+      { q: "The antonym of 'harmony' in a community is ______.", opts: ["unity", "agreement", "conflict", "balance"], ans: 2 },
+      { q: "The museum has ______ thousands of precious antiquities from Upper Egypt.", opts: ["preserved", "preservation", "preserve", "preserving"], ans: 0 },
+      { q: "Many cultural traditions have deep ______ in our nation's history.", opts: ["roots", "leaks", "wages", "drips"], ans: 0 },
+      { q: "Experts worked carefully to ______ the damaged wall paintings.", opts: ["restore", "distort", "deceive", "waste"], ans: 0 },
+      { q: "She gave a wise answer that showed maturity and ______.", opts: ["wisdom", "selfishness", "apathy", "cruelty"], ans: 0 },
+      { q: "Visitors can see the royal jewelry ______ display at the Grand Egyptian Museum.", opts: ["on", "at", "in", "by"], ans: 0 }
+    ]
+  },
+  {
+    id: "unit2",
+    tab: "Unit 2",
+    title: "Unit 2: Hands Help, Hearts Care",
+    arTitle: "الأيادي تساعد، والقلوب ترعى",
+    vocab: [
+      { en: "Volunteer", pos: "v./n.", ar: "يتطوع / متطوع", def: "To offer to do work without being paid." },
+      { en: "Charity", pos: "n.", ar: "جمعية خيرية / إحسان", def: "An organization that helps people in need." },
+      { en: "Community", pos: "n.", ar: "مجتمع محلي", def: "A group of people living in the same area." },
+      { en: "Donate", pos: "v.", ar: "يتبرع", def: "To give money, food, or clothes to help others." },
+      { en: "Generosity", pos: "n.", ar: "كرم / سخاء", def: "The quality of being kind and willing to give." },
+      { en: "Responsibility", pos: "n.", ar: "مسؤولية", def: "A duty to take care of someone or something." },
+      { en: "Empathy", pos: "n.", ar: "تعاطف / تفهم", def: "The ability to understand and share others' feelings." },
+      { en: "Compassion", pos: "n.", ar: "شفقة / رحمة", def: "Deep sympathy and concern for those who suffer." },
+      { en: "Elderly", pos: "adj./n.", ar: "كبار السن", def: "Old people, especially those needing care." },
+      { en: "Cooperation", pos: "n.", ar: "تعاون", def: "Working together toward the same goal." },
+      { en: "Initiative", pos: "n.", ar: "مبادرة", def: "A new plan or action to solve a problem." },
+      { en: "Contribution", pos: "n.", ar: "مساهمة", def: "Something given or done to help achieve a result." },
+      { en: "Dedicated", pos: "adj.", ar: "متفانٍ / مكرّس", def: "Giving a lot of time and energy to something important." },
+      { en: "Empowerment", pos: "n.", ar: "تمكين", def: "Giving people the power and confidence to succeed." },
+      { en: "Foster", pos: "v.", ar: "يعزز / يرعى", def: "To encourage the development of something positive." },
+      { en: "Inclusion", pos: "n.", ar: "دمج / شمول", def: "Including everyone equally regardless of differences." },
+      { en: "Outreach", pos: "n.", ar: "توعية ومساعدة مجتمعية", def: "Bringing services and help to people who need them." },
+      { en: "Shelter", pos: "n./v.", ar: "مأوى / يأوي", def: "A safe place that protects people from danger or weather." },
+      { en: "Welfare", pos: "n.", ar: "رعاية اجتماعية / رفاهية", def: "The health, happiness, and well-being of people." },
+      { en: "Support", pos: "v./n.", ar: "يدعم / دعم", def: "To help and encourage someone in difficult times." }
+    ],
+    synAnt: [
+      { word: "Generosity", ar: "كرم", syn: "kindness / charity", synAr: "طيبة / إحسان", ant: "selfishness / greed", antAr: "أنانية / جشع" },
+      { word: "Support", ar: "يدعم", syn: "assist / back", synAr: "يساعد / يساند", ant: "oppose / abandon", antAr: "يعارض / يتخلى عن" },
+      { word: "Cooperation", ar: "تعاون", syn: "teamwork / unity", synAr: "عمل جماعي / وحدة", ant: "division / rivalry", antAr: "انقسام / تنافس" },
+      { word: "Dedicated", ar: "متفانٍ", syn: "devoted / committed", synAr: "مخلص / ملتزم", ant: "indifferent / lazy", antAr: "غير مبالٍ / كسول" },
+      { word: "Empathy", ar: "تعاطف", syn: "sympathy / compassion", synAr: "شفقة / رحمة", ant: "cruelty / apathy", antAr: "قسوة / لامبالاة" }
+    ],
+    derivatives: [
+      { verb: "volunteer", vAr: "يتطوع", noun: "volunteer", nAr: "متطوع", adj: "voluntary", aAr: "تطوعي" },
+      { verb: "donate", vAr: "يتبرع", noun: "donation", nAr: "تبرع", adj: "donated", aAr: "مُتبرَّع به" },
+      { verb: "cooperate", vAr: "يتعاون", noun: "cooperation", nAr: "تعاون", adj: "cooperative", aAr: "متعاون" },
+      { verb: "contribute", vAr: "يساهم", noun: "contribution", nAr: "مساهمة", adj: "contributory", aAr: "مساهم" },
+      { verb: "empower", vAr: "يمكّن", noun: "empowerment", nAr: "تمكين", adj: "empowered", aAr: "مُمكَّن" }
+    ],
+    prepositions: [
+      { en: "volunteer for / to", ar: "يتطوع لـ" },
+      { en: "donate ... to", ar: "يتبرع بـ ... لـ" },
+      { en: "care for / about", ar: "يعتني بـ / يهتم بـ" },
+      { en: "make a difference to", ar: "يُحدث فرقاً في" },
+      { en: "responsible for", ar: "مسؤول عن" },
+      { en: "in need of", ar: "في حاجة إلى" },
+      { en: "take part in", ar: "يشارك في" }
+    ],
+    quiz: [
+      { q: "Many students ______ at local hospitals during the summer holiday.", opts: ["volunteer", "deceive", "distort", "deplete"], ans: 0 },
+      { q: "Rich businessmen often ______ money to build schools and clinics.", opts: ["donate", "refute", "leak", "exaggerate"], ans: 0 },
+      { q: "The antonym of 'generosity' is ______.", opts: ["kindness", "selfishness", "empathy", "welfare"], ans: 1 },
+      { q: "True ______ means understanding how another person feels.", opts: ["empathy", "vacancy", "accent", "scarcity"], ans: 0 },
+      { q: "Every citizen is responsible ______ keeping their neighborhood clean.", opts: ["of", "for", "at", "with"], ans: 1 },
+      { q: "She is a ______ nurse who works extra hours to help patients.", opts: ["dedicated", "misleading", "viral", "fake"], ans: 0 },
+      { q: "A ______ provides a safe place to stay for homeless people.", opts: ["shelter", "deadline", "rumor", "leak"], ans: 0 },
+      { q: "Working together in ______ helps solve community problems faster.", opts: ["cooperation", "cruelty", "division", "apathy"], ans: 0 },
+      { q: "She made a generous ______ to the children's charity.", opts: ["donate", "donation", "donated", "donating"], ans: 1 },
+      { q: "Small acts of kindness can make a big ______ to someone's life.", opts: ["difference", "rumor", "leak", "wage"], ans: 0 }
+    ,
+      { q: "A local ______ launched a campaign to provide warm blankets for winter.", opts: ["charity", "rumor", "leak", "current"], ans: 0 },
+      { q: "Schools encourage students to take an ______ in helping their neighbors.", opts: ["initiative", "exaggeration", "deception", "vacancy"], ans: 0 },
+      { q: "The word 'sympathy' is similar in meaning to ______.", opts: ["empathy", "selfishness", "cruelty", "rivalry"], ans: 0 },
+      { q: "The antonym of 'cooperation' is ______.", opts: ["teamwork", "unity", "division", "support"], ans: 2 },
+      { q: "We must ______ the elderly and make sure they receive proper medical care.", opts: ["support", "abandon", "oppose", "distort"], ans: 0 },
+      { q: "______ work helps build strong bonds among members of society.", opts: ["Voluntary", "Volunteer", "Voluntarily", "Volunteers"], ans: 0 },
+      { q: "The charity opened a new center for social ______ in the village.", opts: ["welfare", "scarcity", "deception", "leak"], ans: 0 },
+      { q: "Teachers try to ______ a love of reading and helping others in young learners.", opts: ["foster", "refute", "deplete", "exaggerate"], ans: 0 },
+      { q: "Everyone donated food and clothes ______ the flood victims.", opts: ["to", "at", "in", "from"], ans: 0 },
+      { q: "______ means including all people equally in school and community life.", opts: ["Inclusion", "Division", "Hesitation", "Depletion"], ans: 0 }
+    ]
+  },
+  {
+    id: "unit3",
+    tab: "Unit 3",
+    title: "Unit 3: Truth Vs. Lies",
+    arTitle: "الحقيقة مقابل الأكاذيب",
+    vocab: [
+      { en: "Truth", pos: "n.", ar: "الحقيقة", def: "The real facts about a situation or event." },
+      { en: "Honesty", pos: "n.", ar: "الأمانة / الصدق", def: "The quality of telling the truth and not cheating." },
+      { en: "Deceive", pos: "v.", ar: "يخدع / يضلل", def: "To make someone believe something that is not true." },
+      { en: "Rumor", pos: "n.", ar: "شائعة", def: "Unverified information passed quickly from person to person." },
+      { en: "Misleading", pos: "adj.", ar: "مُضلِّل", def: "Giving the wrong idea or impression." },
+      { en: "Fact-check", pos: "v.", ar: "يتحقق من صحة المعلومات", def: "To verify whether facts in a report or post are true." },
+      { en: "Evidence", pos: "n.", ar: "دليل / برهان", def: "Facts or signs that prove something is true." },
+      { en: "Trustworthy", pos: "adj.", ar: "جدير بالثقة", def: "Able to be relied on as honest and truthful." },
+      { en: "Exaggerate", pos: "v.", ar: "يبالغ", def: "To make something seem larger or worse than it really is." },
+      { en: "Reliable", pos: "adj.", ar: "موثوق به", def: "Consistent and dependable in quality or truth." },
+      { en: "Accuracy", pos: "n.", ar: "دقة", def: "Being exact and free from mistakes." },
+      { en: "Claim", pos: "v./n.", ar: "يدّعي / ادعاء", def: "To state something is true without solid proof." },
+      { en: "Confirm", pos: "v.", ar: "يؤكد", def: "To prove that something is definitely true." },
+      { en: "Refute", pos: "v.", ar: "يفنّد / ينفي بالدليل", def: "To prove that a statement or rumor is false." },
+      { en: "Credible", pos: "adj.", ar: "ذو مصداقية", def: "Convincing and able to be believed." },
+      { en: "Distort", pos: "v.", ar: "يشوّه / يحرّف", def: "To twist facts so they are no longer accurate." },
+      { en: "Genuine", pos: "adj.", ar: "أصلي / حقيقي", def: "Real and authentic; not fake." },
+      { en: "Manipulate", pos: "v.", ar: "يتلاعب بـ", def: "To control or influence people unfairly." },
+      { en: "Skeptical", pos: "adj.", ar: "متشكك", def: "Doubting that something is true until proven." },
+      { en: "Viral", pos: "adj.", ar: "واسع الانتشار بسرعة", def: "Spreading rapidly across social media." }
+    ],
+    synAnt: [
+      { word: "Genuine", ar: "حقيقي / أصلي", syn: "real / authentic", synAr: "حقيقي / موثوق", ant: "fake / false", antAr: "مزيف / كاذب" },
+      { word: "Reliable", ar: "موثوق", syn: "trustworthy / dependable", synAr: "جدير بالثقة / يُعتمد عليه", ant: "unreliable / deceitful", antAr: "غير موثوق / مخادع" },
+      { word: "Confirm", ar: "يؤكد", syn: "verify / prove", synAr: "يتحقق / يثبت", ant: "refute / deny", antAr: "يفند / ينكر" },
+      { word: "Misleading", ar: "مضلل", syn: "deceptive / false", synAr: "خادع / زائف", ant: "accurate / truthful", antAr: "دقيق / صادق" },
+      { word: "Distort", ar: "يحرّف", syn: "twist / falsify", synAr: "يلوي / يزور", ant: "clarify / represent", antAr: "يوضح / يبين بدقة" }
+    ],
+    derivatives: [
+      { verb: "deceive", vAr: "يخدع", noun: "deception", nAr: "خداع", adj: "deceptive", aAr: "خادع" },
+      { verb: "rely", vAr: "يعتمد على", noun: "reliability", nAr: "موثوقية", adj: "reliable", aAr: "موثوق" },
+      { verb: "confirm", vAr: "يؤكد", noun: "confirmation", nAr: "تأكيد", adj: "confirmed", aAr: "مؤكد" },
+      { verb: "exaggerate", vAr: "يبالغ", noun: "exaggeration", nAr: "مبالغة", adj: "exaggerated", aAr: "مبالغ فيه" },
+      { verb: "verify", vAr: "يتحقق", noun: "verification", nAr: "تحقق", adj: "verified", aAr: "موثّق" }
+    ],
+    prepositions: [
+      { en: "rely on / depend on", ar: "يعتمد على" },
+      { en: "spread like wildfire", ar: "ينتشر كالنار في الهشيم" },
+      { en: "check the accuracy of", ar: "يتحقق من دقة" },
+      { en: "skeptical about / of", ar: "متشكك بشأن" },
+      { en: "based on evidence", ar: "مبني على دليل" },
+      { en: "warn against", ar: "يحذر من" }
+    ],
+    quiz: [
+      { q: "Always ______ news articles before sharing them on social media.", opts: ["fact-check", "distort", "deceive", "exaggerate"], ans: 0 },
+      { q: "The official statement was released to ______ the false rumor.", opts: ["refute", "spread", "manipulate", "claim"], ans: 0 },
+      { q: "The antonym of 'genuine' is ______.", opts: ["authentic", "real", "fake", "credible"], ans: 2 },
+      { q: "A ______ journalist always checks sources and reports the truth.", opts: ["trustworthy", "misleading", "deceptive", "viral"], ans: 0 },
+      { q: "The advertisement was ______ because it hid the real cost of the product.", opts: ["misleading", "accurate", "verified", "genuine"], ans: 0 },
+      { q: "Police could not arrest the suspect because there was no clear ______.", opts: ["evidence", "rumor", "accent", "shelter"], ans: 0 },
+      { q: "You should only rely ______ trusted websites for medical advice.", opts: ["in", "on", "at", "from"], ans: 1 },
+      { q: "Don't ______ the danger; the situation is completely under control.", opts: ["exaggerate", "confirm", "verify", "preserve"], ans: 0 },
+      { q: "The video went ______ and reached five million views in two days.", opts: ["viral", "skeptical", "elderly", "scarce"], ans: 0 },
+      { q: "Scientists remain ______ about claims that have no scientific proof.", opts: ["skeptical", "fluent", "iconic", "voluntary"], ans: 0 }
+    ,
+      { q: "Good reporters always ______ facts before publishing an urgent story.", opts: ["verify", "distort", "fabricate", "exaggerate"], ans: 0 },
+      { q: "The word 'authentic' is a synonym for ______.", opts: ["genuine", "fake", "false", "deceptive"], ans: 0 },
+      { q: "The antonym of 'confirm' is ______.", opts: ["verify", "prove", "refute", "support"], ans: 2 },
+      { q: "His ______ about winning the award turned out to be completely untrue.", opts: ["claim", "evidence", "accuracy", "honesty"], ans: 0 },
+      { q: "______ reports can confuse readers and spread panic online.", opts: ["Misleading", "Accurate", "Trustworthy", "Reliable"], ans: 0 },
+      { q: "The judge asked for clear ______ to support the witness's statement.", opts: ["evidence", "rumors", "leaks", "drips"], ans: 0 },
+      { q: "We need official ______ before announcing the exam results.", opts: ["confirm", "confirmation", "confirmed", "confirming"], ans: 1 },
+      { q: "Do not let biased headlines ______ the real facts of the report.", opts: ["distort", "clarify", "preserve", "donate"], ans: 0 },
+      { q: "People who spread false news try to ______ public opinion unfairly.", opts: ["manipulate", "empower", "conserve", "restore"], ans: 0 },
+      { q: "Always check the ______ of information before quoting it in an essay.", opts: ["accuracy", "scarcity", "shelter", "vacancy"], ans: 0 }
+    ]
+  },
+  {
+    id: "unit4",
+    tab: "Unit 4",
+    title: "Unit 4: Save and Shine",
+    arTitle: "ادخر وتألق (ترشيد الموارد)",
+    vocab: [
+      { en: "Conserve", pos: "v.", ar: "يرشّد / يحافظ على", def: "To use resources carefully so they are not wasted." },
+      { en: "Impact", pos: "n.", ar: "أثر / تأثير", def: "A powerful effect that something has on a situation." },
+      { en: "Leak", pos: "n./v.", ar: "تسرّب / يتسرب", def: "A hole or crack through which liquid or gas escapes." },
+      { en: "Drip", pos: "v./n.", ar: "يقطر / قطرة", def: "To fall in small drops of liquid." },
+      { en: "Observe", pos: "v.", ar: "يلاحظ / يرصد", def: "To watch carefully in order to learn or notice details." },
+      { en: "Survey", pos: "n./v.", ar: "فحص / استطلاع", def: "A careful examination or study of conditions or opinions." },
+      { en: "Mission", pos: "n.", ar: "مهمة / رسالة", def: "An important task or goal that a group works to achieve." },
+      { en: "Device", pos: "n.", ar: "جهاز / أداة", def: "A piece of equipment made for a particular purpose." },
+      { en: "Maintain", pos: "v.", ar: "يصون / يحافظ على", def: "To keep a machine or building in good working order." },
+      { en: "Assembly", pos: "n.", ar: "طابور / اجتماع", def: "A gathering of students and teachers at school." },
+      { en: "Consumption", pos: "n.", ar: "استهلاك", def: "The amount of energy, water, or goods used." },
+      { en: "Deplete", pos: "v.", ar: "يستنزف", def: "To reduce the supply of something until little remains." },
+      { en: "Eco-friendly", pos: "adj.", ar: "صديق للبيئة", def: "Not harmful to the natural environment." },
+      { en: "Inefficient", pos: "adj.", ar: "غير كفء / مهدر", def: "Wasting time, money, or energy." },
+      { en: "Monitor", pos: "v./n.", ar: "يراقب / جهاز مراقبة", def: "To check and track progress or usage regularly." },
+      { en: "Recycle", pos: "v.", ar: "يعيد تدوير", def: "To process used materials so they can be used again." },
+      { en: "Reuse", pos: "v.", ar: "يعيد استخدام", def: "To use something again instead of throwing it away." },
+      { en: "Scarcity", pos: "n.", ar: "ندرة / نقص", def: "A shortage of something needed, such as water." },
+      { en: "Sustainable", pos: "adj.", ar: "مستدام", def: "Able to continue over time without harming the environment." },
+      { en: "Waste", pos: "v./n.", ar: "يهدر / نفايات", def: "To use more of something than is necessary." }
+    ],
+    synAnt: [
+      { word: "Conserve", ar: "يرشد / يحفظ", syn: "save / preserve", synAr: "يدخر / يصون", ant: "waste / squander", antAr: "يهدر / يبذر" },
+      { word: "Deplete", ar: "يستنزف", syn: "exhaust / drain", synAr: "يستنفد / يفرغ", ant: "replenish / refill", antAr: "يجدد / يعيد ملء" },
+      { word: "Sustainable", ar: "مستدام", syn: "renewable / lasting", synAr: "متجدد / دائم", ant: "unsustainable / temporary", antAr: "غير مستدام / مؤقت" },
+      { word: "Inefficient", ar: "غير كفء", syn: "wasteful / ineffective", synAr: "مهدر / غير فعال", ant: "efficient / productive", antAr: "كفء / منتج" },
+      { word: "Scarcity", ar: "ندرة", syn: "shortage / lack", synAr: "نقص / قلة", ant: "abundance / plenty", antAr: "وفرة / كثرة" }
+    ],
+    derivatives: [
+      { verb: "conserve", vAr: "يرشد", noun: "conservation", nAr: "ترشيد / حفظ", adj: "conservative", aAr: "محافظ" },
+      { verb: "consume", vAr: "يستهلك", noun: "consumption", nAr: "استهلاك", adj: "consumable", aAr: "قابل للاستهلاك" },
+      { verb: "deplete", vAr: "يستنزف", noun: "depletion", nAr: "استنزاف", adj: "depleted", aAr: "مستنزَف" },
+      { verb: "sustain", vAr: "يديم", noun: "sustainability", nAr: "استدامة", adj: "sustainable", aAr: "مستدام" },
+      { verb: "observe", vAr: "يلاحظ", noun: "observation", nAr: "ملاحظة", adj: "observant", aAr: "قوي الملاحظة" }
+    ],
+    prepositions: [
+      { en: "run out (of)", ar: "ينفد (من)" },
+      { en: "cut down on", ar: "يقلل من استهلاك" },
+      { en: "have an impact on", ar: "له تأثير على" },
+      { en: "switch off / turn off", ar: "يطفئ (جهازاً أو نوراً)" },
+      { en: "drip from", ar: "يقطر من" },
+      { en: "aware of", ar: "واعٍ بـ / مدرك لـ" }
+    ],
+    quiz: [
+      { q: "A broken tap that ______ all night wastes dozens of liters of water.", opts: ["drips", "refutes", "claims", "fosters"], ans: 0 },
+      { q: "Solar energy is a ______ source of power that never runs out.", opts: ["sustainable", "deceptive", "inefficient", "anxious"], ans: 0 },
+      { q: "The antonym of 'scarcity' is ______.", opts: ["shortage", "abundance", "leak", "depletion"], ans: 1 },
+      { q: "We must cut ______ on electricity consumption during peak hours.", opts: ["down", "up", "in", "out"], ans: 0 },
+      { q: "Overusing groundwater will ______ our water supplies quickly.", opts: ["deplete", "conserve", "recycle", "maintain"], ans: 0 },
+      { q: "Turning off unused lights has a positive ______ on your electricity bill.", opts: ["impact", "rumor", "accent", "vacancy"], ans: 0 },
+      { q: "Old washing machines are often ______ and use too much power.", opts: ["inefficient", "fluent", "credible", "iconic"], ans: 0 },
+      { q: "If we don't save water today, it will soon run ______.", opts: ["out", "in", "on", "to"], ans: 0 },
+      { q: "Using ______ bags instead of plastic helps protect marine life.", opts: ["eco-friendly", "misleading", "viral", "skeptical"], ans: 0 },
+      { q: "Students presented their water-saving project during the morning ______.", opts: ["assembly", "salary", "artifact", "deception"], ans: 0 }
+    ,
+      { q: "Turning off the tap while brushing your teeth helps ______ water.", opts: ["conserve", "deplete", "waste", "leak"], ans: 0 },
+      { q: "The word 'shortage' is closest in meaning to ______.", opts: ["scarcity", "abundance", "plenty", "impact"], ans: 0 },
+      { q: "The antonym of 'inefficient' is ______.", opts: ["wasteful", "ineffective", "efficient", "careless"], ans: 2 },
+      { q: "Smart meters help families ______ their daily electricity usage.", opts: ["monitor", "refute", "deceive", "exaggerate"], ans: 0 },
+      { q: "We can ______ glass jars and plastic bottles to reduce household waste.", opts: ["recycle", "deplete", "distort", "refute"], ans: 0 },
+      { q: "Water ______ is becoming a serious challenge in many dry regions.", opts: ["scarcity", "harmony", "fluency", "promotion"], ans: 0 },
+      { q: "The school launched a campaign for energy ______ across all classrooms.", opts: ["conserve", "conservation", "conservative", "conserving"], ans: 1 },
+      { q: "Using LED bulbs is an ______ way to save power and money.", opts: ["eco-friendly", "misleading", "deceptive", "anxious"], ans: 0 },
+      { q: "Please ______ off the air conditioner when you leave the room.", opts: ["switch", "run", "drip", "apply"], ans: 0 },
+      { q: "Engineers conducted a ______ of the water pipes to find hidden leaks.", opts: ["survey", "rumor", "gesture", "vacancy"], ans: 0 }
+    ]
+  },
+  {
+    id: "unit5",
+    tab: "Unit 5",
+    title: "Unit 5: Communication & Language Learning",
+    arTitle: "التواصل وتعلم اللغات",
+    vocab: [
+      { en: "Enrich", pos: "v.", ar: "يُثري / يغني", def: "To improve the quality or value of something." },
+      { en: "Confident", pos: "adj.", ar: "واثق من نفسه", def: "Feeling sure about your own abilities." },
+      { en: "Anxious", pos: "adj.", ar: "قلق / متوتر", def: "Feeling worried or nervous about something." },
+      { en: "Embarrassed", pos: "adj.", ar: "محرج", def: "Feeling shy or uncomfortable in front of others." },
+      { en: "Complicated", pos: "adj.", ar: "معقد", def: "Difficult to understand because of many parts." },
+      { en: "Master", pos: "v.", ar: "يتقن", def: "To learn a skill or language completely." },
+      { en: "Interactive", pos: "adj.", ar: "تفاعلي", def: "Involving active communication between people or systems." },
+      { en: "Abroad", pos: "adv.", ar: "في الخارج", def: "In or to a foreign country." },
+      { en: "Appreciate", pos: "v.", ar: "يقدّر", def: "To recognize the value and importance of something." },
+      { en: "Informal", pos: "adj.", ar: "غير رسمي", def: "Relaxed and friendly; suitable for everyday chat." },
+      { en: "Accent", pos: "n.", ar: "لهجة (نطق)", def: "A particular way of pronouncing words." },
+      { en: "Bilingual", pos: "adj.", ar: "ثنائي اللغة", def: "Able to speak two languages fluently." },
+      { en: "Multilingual", pos: "adj.", ar: "متعدد اللغات", def: "Able to speak several languages." },
+      { en: "Clarify", pos: "v.", ar: "يوضّح", def: "To make an idea or statement clearer and easier to understand." },
+      { en: "Context", pos: "n.", ar: "سياق الكلام", def: "The words or situation around a word that explain its meaning." },
+      { en: "Fluency", pos: "n.", ar: "طلاقة", def: "The ability to speak a language smoothly and easily." },
+      { en: "Fluent", pos: "adj.", ar: "طليق اللسان", def: "Able to speak a language easily and accurately." },
+      { en: "Gesture", pos: "n.", ar: "إيماءة / إشارة", def: "A movement of the hands or head to express meaning." },
+      { en: "Misunderstanding", pos: "n.", ar: "سوء فهم", def: "A failure to understand something correctly." },
+      { en: "Willingness", pos: "n.", ar: "رغبة / استعداد", def: "Being ready and happy to do something." }
+    ],
+    synAnt: [
+      { word: "Confident", ar: "واثق", syn: "self-assured / bold", synAr: "واثق / جريء", ant: "anxious / hesitant", antAr: "قلق / متردد" },
+      { word: "Complicated", ar: "معقد", syn: "complex / intricate", synAr: "مركب / متشابك", ant: "simple / straightforward", antAr: "بسيط / مباشر" },
+      { word: "Master", ar: "يتقن", syn: "excel in / perfect", synAr: "يبرع في / يجيد", ant: "fail / struggle with", antAr: "يفشل / يتعثر في" },
+      { word: "Clarify", ar: "يوضح", syn: "explain / simplify", synAr: "يشرح / يبسط", ant: "confuse / obscure", antAr: "يربك / يغمض" },
+      { word: "Enrich", ar: "يثري", syn: "enhance / improve", synAr: "يعزز / يحسن", ant: "impoverish / weaken", antAr: "يفقر / يضعف" }
+    ],
+    derivatives: [
+      { verb: "communicate", vAr: "يتواصل", noun: "communication", nAr: "تواصل", adj: "communicative", aAr: "تواصلي" },
+      { verb: "confide", vAr: "يثق", noun: "confidence", nAr: "ثقة", adj: "confident", aAr: "واثق" },
+      { verb: "pronounce", vAr: "ينطق", noun: "pronunciation", nAr: "نطق", adj: "pronounced", aAr: "منطوق / واضح" },
+      { verb: "clarify", vAr: "يوضح", noun: "clarification", nAr: "توضيح", adj: "clear", aAr: "واضح" },
+      { verb: "interact", vAr: "يتفاعل", noun: "interaction", nAr: "تفاعل", adj: "interactive", aAr: "تفاعلي" }
+    ],
+    prepositions: [
+      { en: "communicate with", ar: "يتواصل مع" },
+      { en: "confident in / about", ar: "واثق في / بشأن" },
+      { en: "anxious about", ar: "قلق بشأن" },
+      { en: "guess from context", ar: "يخمن من السياق" },
+      { en: "study / travel abroad", ar: "يدرس / يسافر في الخارج" },
+      { en: "practice makes perfect", ar: "الممارسة تؤدي للإتقان" }
+    ],
+    quiz: [
+      { q: "Reading English stories will greatly ______ your vocabulary.", opts: ["enrich", "deplete", "distort", "leak"], ans: 0 },
+      { q: "She grew up speaking both Arabic and English, so she is ______.", opts: ["bilingual", "anxious", "skeptical", "elderly"], ans: 0 },
+      { q: "The antonym of 'complicated' is ______.", opts: ["complex", "simple", "hard", "intricate"], ans: 1 },
+      { q: "You can often guess the meaning of a new word from its ______.", opts: ["context", "vacancy", "leak", "shelter"], ans: 0 },
+      { q: "Don't feel ______ when you make a mistake; mistakes help you learn.", opts: ["embarrassed", "fluent", "sustainable", "iconic"], ans: 0 },
+      { q: "Regular practice helps learners achieve ______ in speaking English.", opts: ["fluent", "fluency", "fluently", "influence"], ans: 1 },
+      { q: "Body language and hand ______ help people communicate across cultures.", opts: ["gestures", "artifacts", "rumors", "salaries"], ans: 0 },
+      { q: "He felt anxious ______ speaking in front of a large audience.", opts: ["about", "to", "on", "from"], ans: 0 },
+      { q: "The teacher gave an example to ______ the difficult grammar rule.", opts: ["clarify", "refute", "waste", "deceive"], ans: 0 },
+      { q: "He plans to travel ______ to study engineering at a foreign university.", opts: ["abroad", "viral", "informal", "dripping"], ans: 0 }
+    ,
+      { q: "Speaking a second language helps you ______ your cultural understanding.", opts: ["enrich", "deplete", "leak", "refute"], ans: 0 },
+      { q: "The word 'complex' is a synonym for ______.", opts: ["complicated", "simple", "plain", "easy"], ans: 0 },
+      { q: "The antonym of 'confident' is ______.", opts: ["self-assured", "bold", "anxious", "fluent"], ans: 2 },
+      { q: "A smile or nod is a simple ______ that shows friendliness.", opts: ["gesture", "deadline", "vacancy", "harpoon"], ans: 0 },
+      { q: "Watching English films helps learners improve their listening ______.", opts: ["fluency", "scarcity", "depletion", "vacancy"], ans: 0 },
+      { q: "A person who speaks three or more languages is ______.", opts: ["multilingual", "anxious", "skeptical", "inefficient"], ans: 0 },
+      { q: "Clear ______ is essential to avoid misunderstandings in teamwork.", opts: ["communicate", "communication", "communicative", "communicated"], ans: 1 },
+      { q: "If you don't know a word's meaning, try to guess it from the ______.", opts: ["context", "leak", "salary", "skiff"], ans: 0 },
+      { q: "Language apps make learning vocabulary more ______ and enjoyable.", opts: ["interactive", "wasteful", "deceptive", "ancient"], ans: 0 },
+      { q: "Good ______ is necessary so others can understand your pronunciation.", opts: ["pronunciation", "scarcity", "depletion", "vacancy"], ans: 0 }
+    ]
+  },
+  {
+    id: "unit6",
+    tab: "Unit 6",
+    title: "Unit 6: Job Hunting & Career",
+    arTitle: "البحث عن وظيفة والمسار المهني",
+    vocab: [
+      { en: "Job hunting", pos: "n.", ar: "البحث عن وظيفة", def: "The process of looking for employment." },
+      { en: "Resume / CV", pos: "n.", ar: "سيرة ذاتية", def: "A written summary of your education, skills, and work history." },
+      { en: "Qualifications", pos: "n.", ar: "مؤهلات", def: "Degrees, certificates, or training needed for a job." },
+      { en: "Experience", pos: "n.", ar: "خبرة عملية", def: "Knowledge and skill gained from doing a job." },
+      { en: "Applicant", pos: "n.", ar: "متقدم لوظيفة", def: "A person who formally applies for a job." },
+      { en: "Candidate", pos: "n.", ar: "مرشح للوظيفة", def: "A person being considered for a position." },
+      { en: "Interview", pos: "n./v.", ar: "مقابلة شخصية", def: "A formal meeting to ask questions to a job applicant." },
+      { en: "Career", pos: "n.", ar: "مسار مهني", def: "A profession undertaken for a long period of one's life." },
+      { en: "Requirement", pos: "n.", ar: "متطلب / شرط", def: "Something needed or demanded for a job." },
+      { en: "Employable", pos: "adj.", ar: "مؤهل للتوظيف", def: "Having the skills and qualities employers want." },
+      { en: "Deadline", pos: "n.", ar: "الموعد النهائي", def: "The latest time or date by which something must be completed." },
+      { en: "Employer", pos: "n.", ar: "صاحب عمل", def: "A person or company that pays people to work for them." },
+      { en: "Employee", pos: "n.", ar: "موظف", def: "A person who works for a company or employer." },
+      { en: "Internship", pos: "n.", ar: "تدريب عملي", def: "Temporary work experience for students or graduates." },
+      { en: "Leadership", pos: "n.", ar: "قيادة", def: "The ability to guide, inspire, and manage a team." },
+      { en: "Promotion", pos: "n.", ar: "ترقية", def: "Moving to a higher, more responsible position at work." },
+      { en: "Relevant", pos: "adj.", ar: "ذو صلة / مناسب", def: "Closely connected to the job or topic." },
+      { en: "Salary", pos: "n.", ar: "راتب شهري", def: "Fixed regular payment made to an employee." },
+      { en: "Wage", pos: "n.", ar: "أجر (يومي/أسبوعي)", def: "Payment usually calculated by the hour or week." },
+      { en: "Vacancy", pos: "n.", ar: "وظيفة شاغرة", def: "An available job position waiting to be filled." }
+    ],
+    synAnt: [
+      { word: "Applicant", ar: "متقدم لوظيفة", syn: "candidate / seeker", synAr: "مرشح / باحث عن عمل", ant: "employer / recruiter", antAr: "صاحب عمل / موظِّف" },
+      { word: "Relevant", ar: "مناسب / ذو صلة", syn: "related / suitable", synAr: "مرتبط / ملائم", ant: "irrelevant / unrelated", antAr: "غير ذي صلة / غير مناسب" },
+      { word: "Promotion", ar: "ترقية", syn: "advancement / upgrade", synAr: "تقدم / ترفيع", ant: "demotion / dismissal", antAr: "تنزيل درجة / فصل" },
+      { word: "Employable", ar: "مؤهل للعمل", syn: "qualified / skilled", synAr: "مؤهل / ماهر", ant: "unqualified / unskilled", antAr: "غير مؤهل / غير ماهر" },
+      { word: "Vacancy", ar: "وظيفة شاغرة", syn: "opening / post", synAr: "فرصة عمل / منصب", ant: "occupied post", antAr: "وظيفة مشغولة" }
+    ],
+    derivatives: [
+      { verb: "employ", vAr: "يوظف", noun: "employment", nAr: "توظيف", adj: "employable", aAr: "قابل للتوظيف" },
+      { verb: "apply", vAr: "يتقدم بطلب", noun: "applicant", nAr: "متقدم", adj: "applicable", aAr: "قابل للتطبيق" },
+      { verb: "qualify", vAr: "يؤهل", noun: "qualification", nAr: "مؤهل", adj: "qualified", aAr: "مؤهَّل" },
+      { verb: "promote", vAr: "يرقّي", noun: "promotion", nAr: "ترقية", adj: "promotional", aAr: "ترويجي" },
+      { verb: "require", vAr: "يتطلب", noun: "requirement", nAr: "متطلب", adj: "required", aAr: "مطلوب" }
+    ],
+    prepositions: [
+      { en: "apply for (a job)", ar: "يتقدم بطلب للحصول على (وظيفة)" },
+      { en: "apply to (a company)", ar: "يتقدم بطلب إلى (شركة)" },
+      { en: "in charge of", ar: "مسؤول عن" },
+      { en: "meet the deadline", ar: "يلتزم بالموعد النهائي" },
+      { en: "experienced in", ar: "ذو خبرة في" },
+      { en: "stand out from", ar: "يتميز عن" }
+    ],
+    quiz: [
+      { q: "You must send your updated ______ before applying for the job.", opts: ["CV", "leak", "rumor", "artifact"], ans: 0 },
+      { q: "Over 200 ______ applied for the marketing manager position.", opts: ["applicants", "employers", "ancestors", "monuments"], ans: 0 },
+      { q: "The antonym of 'relevant' is ______.", opts: ["suitable", "related", "irrelevant", "qualified"], ans: 2 },
+      { q: "She worked hard and received a well-deserved ______ to senior editor.", opts: ["promotion", "depletion", "scarcity", "deception"], ans: 0 },
+      { q: "Please submit your application before the Friday ______.", opts: ["deadline", "shelter", "accent", "assembly"], ans: 0 },
+      { q: "Summer ______ give university students valuable real-world work experience.", opts: ["internships", "rumors", "drips", "monuments"], ans: 0 },
+      { q: "He decided to apply ______ the accounting vacancy at the bank.", opts: ["for", "to", "with", "at"], ans: 0 },
+      { q: "Computer skills and fluency in English make graduates more ______.", opts: ["employable", "skeptical", "ancient", "viral"], ans: 0 },
+      { q: "The company announced a new ______ in the customer service department.", opts: ["vacancy", "harmony", "empathy", "identity"], ans: 0 },
+      { q: "Good ______ skills are essential for managing and motivating a team.", opts: ["leadership", "scarcity", "apathy", "hesitation"], ans: 0 }
+    ,
+      { q: "A strong ______ highlights your education, skills, and achievements.", opts: ["CV", "rumor", "leak", "drip"], ans: 0 },
+      { q: "The word 'candidate' is a synonym for ______.", opts: ["applicant", "employer", "manager", "owner"], ans: 0 },
+      { q: "The antonym of 'employable' is ______.", opts: ["qualified", "skilled", "unqualified", "capable"], ans: 2 },
+      { q: "She prepared well for the job ______ by practicing common questions.", opts: ["interview", "rumor", "leak", "assembly"], ans: 0 },
+      { q: "Having computer skills makes your resume more ______ to employers.", opts: ["relevant", "irrelevant", "deceptive", "anxious"], ans: 0 },
+      { q: "A good team leader inspires others and shows strong ______.", opts: ["leadership", "scarcity", "depletion", "apathy"], ans: 0 },
+      { q: "Applicants must meet every job ______ listed in the announcement.", opts: ["require", "requirement", "required", "requiring"], ans: 1 },
+      { q: "He received a monthly ______ plus health insurance at the new company.", opts: ["salary", "rumor", "leak", "skiff"], ans: 0 },
+      { q: "Make sure you submit your application ______ the deadline.", opts: ["before", "on", "at", "from"], ans: 0 },
+      { q: "The company offers a summer ______ for top secondary and university students.", opts: ["internship", "rumor", "depletion", "deception"], ans: 0 }
+    ]
+  },
+  {
+    id: "story",
+    tab: "Story Terms",
+    title: "The Old Man and the Sea — Key Vocabulary",
+    arTitle: "أهم كلمات القصة المقررة (العجوز والبحر — إرنست همنغواي)",
+    vocab: [
+      { en: "Fisherman", pos: "n.", ar: "صياد سمك", def: "Santiago, the old Cuban fisherman who fishes in the Gulf Stream." },
+      { en: "Skiff", pos: "n.", ar: "قارب صيد صغير", def: "A small light boat used for fishing." },
+      { en: "Harpoon", pos: "n.", ar: "رمح صيد الأسماك الكبيرة", def: "A long spear attached to a rope used to catch large fish." },
+      { en: "Marlin", pos: "n.", ar: "سمكة المارلين العملاقة", def: "The huge, noble fish Santiago battles for three days." },
+      { en: "Endurance", pos: "n.", ar: "القدرة على التحمل", def: "The strength to keep going through pain and exhaustion." },
+      { en: "Perseverance", pos: "n.", ar: "المثابرة وعدم الاستسلام", def: "Continued effort to achieve something despite hardship." },
+      { en: "Dignity", pos: "n.", ar: "كرامة / عزة نفس", def: "Calm, noble self-respect even in defeat." },
+      { en: "Companion", pos: "n.", ar: "رفيق", def: "Manolin, the loyal young boy who cares for Santiago." },
+      { en: "Bait", pos: "n.", ar: "طُعم الصيد", def: "Food placed on a hook to attract fish." },
+      { en: "Current", pos: "n.", ar: "تيار مائي", def: "A strong flow of water moving in one direction in the sea." },
+      { en: "Exhausted", pos: "adj.", ar: "منهك تماماً", def: "Extremely tired after great physical effort." },
+      { en: "Defeat", pos: "v./n.", ar: "يهزم / هزيمة", def: "To beat someone; 'A man can be destroyed but not defeated.'" }
+    ],
+    synAnt: [
+      { word: "Perseverance", ar: "مثابرة", syn: "persistence / determination", synAr: "إصرار / عزيمة", ant: "surrender / giving up", antAr: "استسلام / تخلي" },
+      { word: "Exhausted", ar: "منهك", syn: "worn out / fatigued", synAr: "متعب للغاية / مرهق", ant: "energetic / refreshed", antAr: "نشيط / منتعش" },
+      { word: "Dignity", ar: "كرامة", syn: "honor / pride", synAr: "شرف / عزة نفس", ant: "shame / disgrace", antAr: "عار / مهانة" }
+    ],
+    derivatives: [
+      { verb: "endure", vAr: "يتحمل", noun: "endurance", nAr: "تحمّل", adj: "enduring", aAr: "دائم / صامد" },
+      { verb: "persevere", vAr: "يثابر", noun: "perseverance", nAr: "مثابرة", adj: "persevering", aAr: "مثابر" },
+      { verb: "exhaust", vAr: "ينهك", noun: "exhaustion", nAr: "إنهاك", adj: "exhausted", aAr: "منهك" }
+    ],
+    prepositions: [
+      { en: "sail out into the sea", ar: "يبحر بعيداً في عرض البحر" },
+      { en: "struggle against", ar: "يكافح ضد" },
+      { en: "loyal to", ar: "مخلص لـ" },
+      { en: "destroyed but not defeated", ar: "يُدمَّر ولكن لا يُهزَم" }
+    ],
+    quiz: [
+      { q: "Santiago sailed far out into the Gulf Stream in his small ______.", opts: ["skiff", "shelter", "deadline", "vacancy"], ans: 0 },
+      { q: "Santiago used a ______ to kill the giant marlin beside his boat.", opts: ["harpoon", "rumor", "gesture", "survey"], ans: 0 },
+      { q: "Manolin was Santiago's loyal young ______ who brought him food.", opts: ["companion", "employer", "applicant", "ancestor"], ans: 0 },
+      { q: "The antonym of 'perseverance' is ______.", opts: ["determination", "surrender", "endurance", "dignity"], ans: 1 },
+      { q: "Santiago famously says: 'A man can be destroyed but not ______.'", opts: ["defeated", "restored", "promoted", "clarified"], ans: 0 }
+    ,
+      { q: "Santiago fished alone in the Gulf Stream for eighty-four days without catching a fish.", opts: ["True fact from the story", "False rumor", "Deadline", "Vacancy"], ans: 0 },
+      { q: "The giant ______ pulled Santiago's skiff far out to sea during their struggle.", opts: ["marlin", "artifact", "vacancy", "assembly"], ans: 0 },
+      { q: "The word 'persistence' is closest in meaning to ______.", opts: ["perseverance", "surrender", "shame", "neglect"], ans: 0 },
+      { q: "The antonym of 'exhausted' is ______.", opts: ["worn out", "fatigued", "energetic", "tired"], ans: 2 },
+      { q: "Santiago showed great ______ and courage even when sharks attacked his catch.", opts: ["dignity", "selfishness", "deception", "vacancy"], ans: 0 },
+      { q: "______ is the ability to keep going through pain and hardship.", opts: ["Endurance", "Scarcity", "Deception", "Vacancy"], ans: 0 },
+      { q: "Santiago put fresh ______ on his hooks to attract large fish in deep water.", opts: ["bait", "rumor", "salary", "resume"], ans: 0 },
+      { q: "A strong sea ______ carried the boat along with the giant fish.", opts: ["current", "deadline", "vacancy", "artifact"], ans: 0 },
+      { q: "Santiago remained calm and kept his ______ despite losing the marlin to sharks.", opts: ["dignity", "dishonesty", "waste", "leak"], ans: 0 },
+      { q: "The story teaches that human ______ and spirit can endure great trials.", opts: ["endurance", "deception", "scarcity", "vacancy"], ans: 0 }
+    ]
+  }
+];
+
+let currentUnit = "unit1";
+let searchLang = "en"; // 'en' or 'ar'
+let speechRate = 1.0;
+let speechAccent = "en-US"; // 'en-US' or 'en-GB'
+let selectedAnswers = {};
+let checkedQuizzes = {};
+let flippedCards = {};
+let studiedWords = {};
+let activeRecognition = null;
+
+function escapeJs(str) {
+  return String(str).split('\\').join('\\\\').split("'").join("\\'");
+}
+
+function clearSpeakingHighlight() {
+  document.querySelectorAll(".speaking-now").forEach(el => el.classList.remove("speaking-now"));
+}
+
+function highlightElementWhileSpeaking(triggerEl) {
+  clearSpeakingHighlight();
+  if (!triggerEl) return;
+  const host = triggerEl.closest(".vocab-card, .q-card, tr, .prep-item");
+  if (host) host.classList.add("speaking-now");
+}
+
+function speakText(text, triggerEl = null, wordKey = null) {
+  if (wordKey) {
+    studiedWords[wordKey] = true;
+    updateHeroProgress();
+  }
+  if (!("speechSynthesis" in window)) {
+    alert("Your browser does not support text-to-speech pronunciation.");
+    return;
+  }
+  window.speechSynthesis.cancel();
+  highlightElementWhileSpeaking(triggerEl);
+
+  const cleanText = String(text).replace(/\.\.\./g, " ").replace(/\//g, " or ");
+  const utter = new SpeechSynthesisUtterance(cleanText);
+  utter.lang = speechAccent;
+
+  const voices = window.speechSynthesis.getVoices ? window.speechSynthesis.getVoices() : [];
+  if (voices.length > 0) {
+    const exactVoice = voices.find(v => v.lang && v.lang.toLowerCase() === speechAccent.toLowerCase());
+    const prefixVoice = voices.find(v => v.lang && v.lang.toLowerCase().startsWith(speechAccent.slice(0, 2).toLowerCase()));
+    if (exactVoice) utter.voice = exactVoice;
+    else if (prefixVoice) utter.voice = prefixVoice;
+  }
+
+  utter.rate = speechRate;
+  utter.onend = () => clearSpeakingHighlight();
+  utter.onerror = () => clearSpeakingHighlight();
+  window.speechSynthesis.speak(utter);
+}
+
+function speakQuestion(unitId, qIdx, triggerEl = null) {
+  const unit = unitsData.find(u => u.id === unitId);
+  if (!unit || !unit.quiz[qIdx]) return;
+  const spoken = unit.quiz[qIdx].q.replace(/______/g, " ... ").replace(/\s+/g, " ").trim();
+  speakText(spoken, triggerEl);
+}
+
+function toggleAccent() {
+  const btn = document.getElementById("accentBtn");
+  if (speechAccent === "en-US") {
+    speechAccent = "en-GB";
+    btn.textContent = "🇬🇧 UK";
+    btn.classList.add("uk-mode");
+  } else {
+    speechAccent = "en-US";
+    btn.textContent = "🇺🇸 US";
+    btn.classList.remove("uk-mode");
+  }
+}
+
+function toggleSpeed() {
+  const btn = document.getElementById("speedBtn");
+  if (speechRate === 1.0) {
+    speechRate = 0.72;
+    btn.textContent = "🐢 Speed: Slow";
+    btn.classList.add("active-toggle");
+  } else {
+    speechRate = 1.0;
+    btn.textContent = "🐢 Speed: Normal";
+    btn.classList.remove("active-toggle");
+  }
+}
+
+function toggleArabic() {
+  const btn = document.getElementById("hideArBtn");
+  document.body.classList.toggle("hide-arabic");
+  const hidden = document.body.classList.contains("hide-arabic");
+  btn.textContent = hidden ? "👁️ Show Arabic" : "👁️ Hide Arabic";
+  btn.classList.toggle("active-toggle", hidden);
+}
+
+function toggleFocusMode() {
+  const btn = document.getElementById("focusBtn");
+  document.body.classList.toggle("focus-mode");
+  const isFocus = document.body.classList.contains("focus-mode");
+  btn.textContent = isFocus ? "🚪 Exit Focus" : "🎯 Focus";
+  btn.classList.toggle("active-toggle", isFocus);
+}
+
+function toggleFlipCard(cardKey, event) {
+  if (event && event.target && event.target.closest(".speak-btn")) return;
+  flippedCards[cardKey] = !flippedCards[cardKey];
+  studiedWords[cardKey] = true;
+  renderContent(true);
+}
+
+function updateHeroProgress() {
+  const u = unitsData.find(item => item.id === currentUnit);
+  if (!u) return;
+  const totalTasks = u.vocab.length + u.quiz.length;
+  let completedTasks = 0;
+
+  u.vocab.forEach((_, idx) => {
+    if (studiedWords[`${u.id}_v_${idx}`]) completedTasks++;
+  });
+  u.quiz.forEach((_, idx) => {
+    if (selectedAnswers[`${u.id}_${idx}`] !== undefined) completedTasks++;
+  });
+
+  const pct = totalTasks > 0 ? Math.min(100, Math.round((completedTasks / totalTasks) * 100)) : 0;
+  const labelEl = document.getElementById("heroProgressLabel");
+  const pctEl = document.getElementById("heroProgressPct");
+  const fillEl = document.getElementById("heroProgressFill");
+
+  if (labelEl) labelEl.textContent = `📊 ${u.tab} Progress: ${completedTasks} / ${totalTasks} activities`;
+  if (pctEl) pctEl.textContent = `${pct}%`;
+  if (fillEl) fillEl.style.width = `${pct}%`;
+}
+
+function toggleSearchLang() {
+  searchLang = (searchLang === "en") ? "ar" : "en";
+  const langBtn = document.getElementById("searchLangBtn");
+  const input = document.getElementById("searchInput");
+  const statusEl = document.getElementById("voiceStatus");
+
+  if (activeRecognition) {
+    activeRecognition.stop();
+    activeRecognition = null;
+    document.getElementById("voiceBtn").classList.remove("listening");
+  }
+
+  if (searchLang === "ar") {
+    langBtn.textContent = "عربي";
+    langBtn.classList.add("ar-mode");
+    input.placeholder = "ابحث بالعربية عن المعنى...";
+    input.dir = "rtl";
+    statusEl.textContent = "البحث: عربي";
+  } else {
+    langBtn.textContent = "EN";
+    langBtn.classList.remove("ar-mode");
+    input.placeholder = "Search English word...";
+    input.dir = "ltr";
+    statusEl.textContent = "Search: English";
+  }
+  input.value = "";
+  renderContent();
+}
+
+function startVoiceSearch() {
+  const SpeechRec = window.SpeechRecognition || window.webkitSpeechRecognition;
+  const voiceBtn = document.getElementById("voiceBtn");
+  const statusEl = document.getElementById("voiceStatus");
+
+  if (!SpeechRec) {
+    statusEl.textContent = searchLang === "ar" ? "المتصفح لا يدعم الصوت" : "Voice not supported";
+    return;
+  }
+
+  if (window.location.protocol === "file:") {
+    statusEl.textContent = searchLang === "ar" ? "افتح عبر HTTPS أو خادم للميكروفون" : "Use HTTPS / server for mic";
+  }
+
+  if (activeRecognition) {
+    activeRecognition.stop();
+    activeRecognition = null;
+    voiceBtn.classList.remove("listening");
+    return;
+  }
+
+  const rec = new SpeechRec();
+  activeRecognition = rec;
+  rec.lang = (searchLang === "ar") ? "ar-EG" : "en-US";
+  rec.interimResults = false;
+  rec.maxAlternatives = 1;
+
+  voiceBtn.classList.add("listening");
+  statusEl.textContent = (searchLang === "ar") ? "جاري الاستماع..." : "Listening...";
+
+  rec.onresult = (event) => {
+    const transcript = event.results[0][0].transcript.trim();
+    const input = document.getElementById("searchInput");
+    input.value = transcript;
+    statusEl.textContent = `"${transcript}"`;
+    renderContent();
+  };
+
+  rec.onerror = (event) => {
+    const err = event && event.error ? event.error : "unknown";
+    if (err === "not-allowed" || err === "service-not-allowed") {
+      statusEl.textContent = searchLang === "ar" ? "اسمح بالوصول للميكروفون" : "Allow microphone permission";
+    } else if (err === "no-speech") {
+      statusEl.textContent = searchLang === "ar" ? "لم يُلتقط صوت — تحدّث بوضوح" : "No speech detected";
+    } else if (err === "audio-capture") {
+      statusEl.textContent = searchLang === "ar" ? "لا يوجد ميكروفون متاح" : "No microphone found";
+    } else if (err === "network") {
+      statusEl.textContent = searchLang === "ar" ? "تحقق من اتصال الإنترنت" : "Network error";
+    } else {
+      statusEl.textContent = searchLang === "ar" ? "تعذر التعرف على الصوت" : "Voice recognition error";
+    }
+  };
+
+  rec.onend = () => {
+    voiceBtn.classList.remove("listening");
+    activeRecognition = null;
+  };
+
+  try {
+    rec.start();
+  } catch (e) {
+    voiceBtn.classList.remove("listening");
+    activeRecognition = null;
+    statusEl.textContent = searchLang === "ar" ? "تعذر تشغيل الميكروفون" : "Could not start mic";
+  }
+}
+
+function renderTabs() {
+  const tabsEl = document.getElementById("unitTabs");
+  tabsEl.innerHTML = unitsData.map(u => `
+    <button type="button" class="tab-btn u-${u.id} ${u.id === currentUnit ? "active" : ""}" onclick="selectUnit('${u.id}')">
+      ${u.tab}
+    </button>
+  `).join("");
+}
+
+function selectUnit(id) {
+  currentUnit = id;
+  document.getElementById("searchInput").value = "";
+  document.getElementById("voiceStatus").textContent = "";
+  renderTabs();
+  renderContent();
+  window.scrollTo({ top: 0, behavior: "smooth" });
+}
+
+function chooseOption(unitId, qIdx, optIdx) {
+  if (checkedQuizzes[unitId]) return;
+  selectedAnswers[`${unitId}_${qIdx}`] = optIdx;
+  renderContent(true);
+}
+
+function checkMyAnswers(unitId) {
+  checkedQuizzes[unitId] = true;
+  renderContent(true);
+}
+
+function retryMistakesOnly(unitId) {
+  const unit = unitsData.find(u => u.id === unitId);
+  if (!unit) return;
+  let firstMistakeIdx = -1;
+  unit.quiz.forEach((q, idx) => {
+    const chosen = selectedAnswers[`${unitId}_${idx}`];
+    if (chosen !== q.ans) {
+      delete selectedAnswers[`${unitId}_${idx}`];
+      if (firstMistakeIdx === -1) firstMistakeIdx = idx;
+    }
+  });
+  delete checkedQuizzes[unitId];
+  renderContent(true);
+  if (firstMistakeIdx !== -1) {
+    const targetEl = document.getElementById(`qcard_${unitId}_${firstMistakeIdx}`);
+    if (targetEl) targetEl.scrollIntoView({ behavior: "smooth", block: "center" });
+  }
+}
+
+function resetQuiz(unitId) {
+  const unit = unitsData.find(u => u.id === unitId);
+  if (!unit) return;
+  unit.quiz.forEach((_, idx) => {
+    delete selectedAnswers[`${unitId}_${idx}`];
+  });
+  delete checkedQuizzes[unitId];
+  renderContent(true);
+}
+
+function getFeedbackMessage(pct) {
+  if (pct === 100) return "ممتاز جداً! إتقان كامل بنسبة 100% — عمل رائع ومشرّف.";
+  if (pct >= 80) return "أداء متميز جداً! راجع النقاط البسيطة لتصل إلى الدرجة الكاملة.";
+  if (pct >= 60) return "مستوى جيد! أعد قراءة الكلمات والمرادفات ثم جرّب الاختبار مرة أخرى.";
+  return "بداية جيدة! استمع للكلمات ببطء وراجع معانيها ثم أعد المحاولة بثقة.";
+}
+
+function renderContent(keepScroll = false) {
+  const scrollY = window.scrollY;
+  const query = document.getElementById("searchInput").value.trim().toLowerCase();
+  const container = document.getElementById("mainContainer");
+
+  if (query.length > 0) {
+    let html = `
+      <div class="unit-banner">
+        <div>
+          <h2>Search Results for "${query}"</h2>
+          <span class="ar-subtitle">نتائج البحث عبر جميع الوحدات والقصة</span>
+        </div>
+      </div>
+    `;
+    let totalMatches = 0;
+
+    unitsData.forEach(u => {
+      const matched = u.vocab.filter(v => {
+        if (searchLang === "ar") {
+          return v.ar.toLowerCase().includes(query);
+        }
+        return v.en.toLowerCase().includes(query) || v.def.toLowerCase().includes(query);
+      });
+      if (matched.length > 0) {
+        totalMatches += matched.length;
+        html += `
+          <div class="section-card">
+            <div class="section-title">
+              <span>${u.title}</span>
+              <span class="section-tag">${matched.length} result(s)</span>
+            </div>
+            <div class="vocab-grid">
+              ${matched.map(v => `
+                <div class="vocab-card">
+                  <div>
+                    <div class="vocab-top">
+                      <div><span class="word-en">${v.en}</span><span class="pos-tag">${v.pos}</span></div>
+                      <button type="button" class="speak-btn" onclick="speakText('${escapeJs(v.en)}', this)">🔊 Listen</button>
+                    </div>
+                    <div class="word-ar">${v.ar}</div>
+                  </div>
+                  <div class="word-def">${v.def}</div>
+                </div>
+              `).join("")}
+            </div>
+          </div>
+        `;
+      }
+    });
+
+    if (totalMatches === 0) {
+      html += `<div class="section-card"><p>No matching words found for "<strong>${query}</strong>". Try another word or use the 🎤 voice search button.</p></div>`;
+    }
+
+    container.innerHTML = html;
+    updateHeroProgress();
+    return;
+  }
+
+  const u = unitsData.find(item => item.id === currentUnit);
+  const isChecked = !!checkedQuizzes[u.id];
+
+  let answeredCount = 0;
+  let correctCount = 0;
+  let mistakeItems = [];
+
+  u.quiz.forEach((q, idx) => {
+    const chosen = selectedAnswers[`${u.id}_${idx}`];
+    if (chosen !== undefined) answeredCount++;
+    if (isChecked) {
+      if (chosen === q.ans) {
+        correctCount++;
+      } else {
+        mistakeItems.push({
+          idx,
+          q: q.q,
+          chosenText: chosen !== undefined ? q.opts[chosen] : "Not answered",
+          correctText: q.opts[q.ans]
+        });
+      }
+    }
+  });
+
+  const pct = u.quiz.length > 0 ? Math.round((correctCount / u.quiz.length) * 100) : 0;
+
+  container.innerHTML = `
+    <div class="unit-banner">
+      <div>
+        <h2>${u.title}</h2>
+        <span class="ar-subtitle">${u.arTitle}</span>
+      </div>
+      <div class="unit-stats">
+        <span class="stat-pill">📚 ${u.vocab.length} Vocabulary Items</span>
+        <span class="stat-pill">🔄 ${u.synAnt.length} Syn / Ant Rows</span>
+        <span class="stat-pill">🧩 ${u.derivatives.length} Derivatives</span>
+        <span class="stat-pill">📝 ${u.quiz.length} Quiz Questions</span>
+      </div>
+    </div>
+
+    <section class="section-card">
+      <div class="section-title">
+        <span>1. Key &amp; Additional Vocabulary (الكلمات الأساسية والإضافية والتعريفات)</span>
+        <span class="section-tag">Click Card to Flip • Click 🔊 to Listen</span>
+      </div>
+      <div class="vocab-grid">
+        ${u.vocab.map((v, vIdx) => {
+          const cardKey = `${u.id}_v_${vIdx}`;
+          const isFlipped = !!flippedCards[cardKey];
+          const isStudied = !!studiedWords[cardKey];
+          return `
+            <div class="vocab-card ${isFlipped ? "flipped" : ""}" onclick="toggleFlipCard('${cardKey}', event)">
+              <div>
+                <div class="vocab-top">
+                  <div><span class="word-en">${v.en}</span><span class="pos-tag">${v.pos}</span></div>
+                  <button type="button" class="speak-btn" onclick="speakText('${escapeJs(v.en)}', this, '${cardKey}')">🔊</button>
+                </div>
+                ${!isFlipped ? `<div class="word-ar">${v.ar}</div>` : `<div class="word-ar">${v.ar}</div>`}
+              </div>
+              <div class="word-def">${v.def}</div>
+              <div class="card-flip-hint">
+                <span>${isFlipped ? "🔄 Click to flip front" : "🃏 Flip flashcard"}</span>
+                ${isStudied ? `<span class="mastered-badge">✓ Reviewed</span>` : ""}
+              </div>
+            </div>
+          `;
+        }).join("")}
+      </div>
+    </section>
+
+    <section class="section-card">
+      <div class="section-title">
+        <span>2. Synonyms &amp; Antonyms (المترادفات والمتضادات بالمعنى)</span>
+        <span class="section-tag">Meaning Included</span>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Word (الكلمة)</th>
+              <th>Synonym (المرادف ومعناه)</th>
+              <th>Antonym (المضاد ومعناه)</th>
+            </tr>
+          </thead>
+          <tbody>
+            ${u.synAnt.map(row => `
+              <tr>
+                <td>
+                  <div class="cell-flex">
+                    <div><strong>${row.word}</strong><span class="ar-inline">${row.ar}</span></div>
+                    <button type="button" class="speak-btn" onclick="speakText('${escapeJs(row.word)}', this)">🔊</button>
+                  </div>
+                </td>
+                <td>
+                  <div class="cell-flex">
+                    <div><strong>${row.syn}</strong><span class="ar-inline">${row.synAr}</span></div>
+                    <button type="button" class="speak-btn" onclick="speakText('${escapeJs(row.syn)}', this)">🔊</button>
+                  </div>
+                </td>
+                <td>
+                  <div class="cell-flex">
+                    <div><strong>${row.ant}</strong><span class="ar-inline">${row.antAr}</span></div>
+                    <button type="button" class="speak-btn" onclick="speakText('${escapeJs(row.ant)}', this)">🔊</button>
+                  </div>
+                </td>
+              </tr>
+            `).join("")}
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="section-card">
+      <div class="section-title">
+        <span>3. Word Families &amp; Derivatives (المشتقات اللغوية)</span>
+        <span class="section-tag">Verb • Noun • Adjective</span>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Verb (الفعل)</th>
+              <th>Noun (الاسم)</th>
+              <th>Adjective (الصفة)</th>
+            </tr>
+          </thead>
+          <tbody>
+            ${u.derivatives.map(d => `
+              <tr>
+                <td>
+                  <div class="cell-flex">
+                    <div><strong>${d.verb}</strong><span class="ar-inline">${d.vAr}</span></div>
+                    <button type="button" class="speak-btn" onclick="speakText('${escapeJs(d.verb)}', this)">🔊</button>
+                  </div>
+                </td>
+                <td>
+                  <div class="cell-flex">
+                    <div><strong>${d.noun}</strong><span class="ar-inline">${d.nAr}</span></div>
+                    <button type="button" class="speak-btn" onclick="speakText('${escapeJs(d.noun)}', this)">🔊</button>
+                  </div>
+                </td>
+                <td>
+                  <div class="cell-flex">
+                    <div><strong>${d.adj}</strong><span class="ar-inline">${d.aAr}</span></div>
+                    <button type="button" class="speak-btn" onclick="speakText('${escapeJs(d.adj)}', this)">🔊</button>
+                  </div>
+                </td>
+              </tr>
+            `).join("")}
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="section-card">
+      <div class="section-title">
+        <span>4. Important Prepositions &amp; Expressions (حروف الجر والتعبيرات)</span>
+        <span class="section-tag">Collocations</span>
+      </div>
+      <div class="prep-grid">
+        ${u.prepositions.map(p => `
+          <div class="prep-item">
+            <div>
+              <div class="prep-en">${p.en}</div>
+              <div class="prep-ar">${p.ar}</div>
+            </div>
+            <button type="button" class="speak-btn" onclick="speakText('${escapeJs(p.en)}', this)">🔊</button>
+          </div>
+        `).join("")}
+      </div>
+    </section>
+
+    <section class="quiz-box">
+      <div class="quiz-header">
+        <h3>📝 ${u.tab} Assessment Quiz (اختبار الوحدة)</h3>
+        <div class="progress-pill">Answered: ${answeredCount} / ${u.quiz.length}</div>
+      </div>
+
+      ${u.quiz.map((q, qIdx) => {
+        const chosen = selectedAnswers[`${u.id}_${qIdx}`];
+        let cardClass = "q-card";
+        let feedbackHtml = "";
+
+        if (isChecked) {
+          if (chosen === undefined) {
+            cardClass += " card-unanswered";
+            feedbackHtml = `<div class="q-feedback" style="color:#b45309;">Unanswered — Correct answer: <strong>${q.opts[q.ans]}</strong></div>`;
+          } else if (chosen === q.ans) {
+            cardClass += " card-correct";
+            feedbackHtml = `<div class="q-feedback" style="color:var(--success);">✔ Correct!</div>`;
+          } else {
+            cardClass += " card-wrong";
+            feedbackHtml = `<div class="q-feedback" style="color:var(--danger);">✘ Incorrect — Correct answer: <strong>${q.opts[q.ans]}</strong></div>`;
+          }
+        }
+
+        return `
+          <div class="${cardClass}" id="qcard_${u.id}_${qIdx}">
+            <div class="q-top">
+              <div class="q-text">${qIdx + 1}. ${q.q}</div>
+              <button type="button" class="speak-btn" onclick="speakQuestion('${u.id}', ${qIdx}, this)" title="Listen to question">🔊</button>
+            </div>
+            <div class="options-grid">
+              ${q.opts.map((opt, optIdx) => {
+                let btnClass = "opt-btn";
+                if (!isChecked && chosen === optIdx) {
+                  btnClass += " selected";
+                } else if (isChecked) {
+                  if (optIdx === q.ans) btnClass += " correct-ans";
+                  else if (optIdx === chosen && chosen !== q.ans) btnClass += " wrong-ans";
+                }
+                return `
+                  <button type="button" class="${btnClass}" ${isChecked ? "disabled" : ""} onclick="chooseOption('${u.id}', ${qIdx}, ${optIdx})">
+                    ${String.fromCharCode(65 + optIdx)}) ${opt}
+                  </button>
+                `;
+              }).join("")}
+            </div>
+            ${feedbackHtml}
+          </div>
+        `;
+      }).join("")}
+
+      <div class="quiz-actions">
+        <button type="button" class="check-btn" onclick="checkMyAnswers('${u.id}')">✅ Check My Answers</button>
+        <button type="button" class="reset-btn" onclick="resetQuiz('${u.id}')">🔄 Reset Quiz</button>
+      </div>
+
+      ${isChecked ? `
+        <div class="result-banner">
+          <div class="result-score">Your Score: ${correctCount} / ${u.quiz.length} (${pct}%)</div>
+          <div class="result-msg">${getFeedbackMessage(pct)}</div>
+        </div>
+        ${mistakeItems.length > 0 ? `
+          <div class="mistakes-bank">
+            <div class="mistakes-bank-header">
+              <h4>🎯 Automatic Mistakes Review Bank (${mistakeItems.length} item${mistakeItems.length > 1 ? "s" : ""} to master)</h4>
+              <button type="button" class="retry-mistakes-btn" onclick="retryMistakesOnly('${u.id}')">🔁 Retry Mistakes Only</button>
+            </div>
+            ${mistakeItems.map(m => `
+              <div class="mistake-item">
+                <div class="mistake-q">Q${m.idx + 1}. ${m.q}</div>
+                <div class="mistake-meta">
+                  <span style="color:#b91c1c;">✘ Your choice: ${m.chosenText}</span>
+                  <span style="color:#15803d;">✔ Correct answer: ${m.correctText}</span>
+                </div>
+              </div>
+            `).join("")}
+          </div>
+        ` : ""}
+      ` : ""}
+    </section>
+  `;
+
+  updateHeroProgress();
+
+  if (keepScroll) {
+    window.scrollTo(0, scrollY);
+  }
+}
+
+document.getElementById("searchInput").addEventListener("input", () => {
+  document.getElementById("voiceStatus").textContent = "";
+  renderContent();
+});
+
+renderTabs();
+renderContent();
+
+</script>
+</body>
+</html>
